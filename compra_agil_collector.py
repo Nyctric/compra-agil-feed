@@ -99,7 +99,7 @@ MAX_VIABLES_FEED = int(_CFG.get("max_viables_feed", 30))
 MAX_SIN_EVALUAR = int(_CFG.get("max_sin_evaluar", 60))
 # Casos dudosos (sin material, detalle en adjunto ilegible): se publican marcados "revisar" para que decida el usuario.
 MAX_REVISAR_FEED = int(_CFG.get("max_revisar_feed", 40))
-# Grupo "Láser R1": lo que no se imprime en 3D pero sí se haría con un láser CO2 (Bambu Lab R1).
+# Grupo "BAMBU R1": lo que no se imprime en 3D pero sí se haría con un láser CO2 (Bambu Lab R1).
 MAX_LASER_FEED = int(_CFG.get("max_laser_feed", 30))
 # Marcas del usuario desde la app ("la hago" / "no la hago"): mandan sobre la IA y le sirven de ejemplos.
 EJEMPLOS_USUARIO = [e for e in (_CFG.get("ejemplos_usuario") or []) if isinstance(e, dict) and e.get("c")]
@@ -223,7 +223,7 @@ FUERTES = ["impresion 3d","impresora 3d","impreso en 3d","3d","maqueta","prototi
 DEBILES = ["repuesto","pieza","plastico","gabinete","carcasa","molde","resina","filamento","pla",
   "modelado","modelo","rotulo","placa","estuche","organizador","dispensador","atril","acrilico",
   "senalizacion","decoracion","juguete","rompecabezas","ajedrez","ortesis","ferula","maceta",
-  "reconocimiento","premiacion","premio","premiar","copa","logo","soporte","grabado","laser","mdf","terciado"]
+  "reconocimiento","premiacion","premio","premiar","copa","logo","soporte","grabado","laser","mdf","terciado","timbre","cristal","termo"]
 WHITELIST_EXTRA = FUERTES + DEBILES
 # Contexto que casi nunca termina en una pieza impresa. No descarta: resta
 # prioridad, salvo que el título también tenga un término FUERTE.
@@ -1427,16 +1427,23 @@ PROMPT_EVAL = ("Perfil de capacidades:\n" + PERFIL.replace("{", "(").replace("}"
     "hay dudas). r = razón de máx 10 palabras que cite el material o producto que decide. "
     "e = cita textual (máx 100 caracteres) copiada del texto (n, d, p o a) que te hizo decidir.\n"
     "{ejemplos}"
-    "8. CAMPO l (láser, independiente de v), SÉ PRECISO: la empresa evalúa comprar un láser CO2 Bambu Lab R1 de "
-    "55 W, área 600x300 mm, que CORTA y GRABA planchas de madera, MDF, terciado, durolac/hardboard, acrílico, "
-    "cuero y ecocuero. Marca l=true SOLO si la mayor parte del valor pedido son piezas planas de ESOS materiales "
-    "(o sin material indicado y que normalmente se hacen en madera o acrílico), cortadas o grabadas, solas o con "
-    "accesorios de compra (argollas, broches, bases): galvanos y placas de madera o acrílico, llaveros de "
-    "madera/durolac/acrílico/cuero, medallas de madera o acrílico, letreros y señalética de acrílico o madera, "
-    "souvenirs y cajas de madera. l=false si el producto es de VIDRIO o CRISTAL (galvanos, trofeos o placas de "
-    "cristal o vidrio: NO los trabaja aunque el láser grabe vidrio), de metal (placas de bronce, acero, aluminio, "
-    "medallas metálicas fundidas o acuñadas), de piedra, mármol, cerámica o resina fundida, o si son trofeos de "
-    "copa o figuras volumétricas de catálogo. Ante duda sobre el material, l=false y q=true. l no cambia v.\n"
+    "8. CAMPO l (láser, independiente de v): la empresa evalúa comprar un láser CO2 Bambu Lab R1 de 55 W, área "
+    "600x300 mm. Marca l=true si la mayor parte del valor pedido se resuelve CORTANDO o GRABANDO con ese láser, "
+    "aunque las piezas en blanco o los accesorios se compren (argollas, broches, bases, cajas). Un CO2 de 55 W:\n"
+    "- CORTA y GRABA: madera, MDF, terciado, durolac/hardboard, cholguán, bambú, corcho, acrílico (PMMA), cuero y "
+    "ecocuero, tela y fieltro, papel, cartón y cartulina, goma de timbres, espuma EVA.\n"
+    "- Solo GRABA (no corta): vidrio y cristal (incluido K9), espejo, piedra, granito, mármol, pizarra, cerámica, "
+    "azulejo y porcelana, metal anodizado, pintado o con recubrimiento (aluminio anodizado, termos y botellas "
+    "pintadas), y acero inoxidable con spray de marcado.\n"
+    "Ejemplos l=true: galvanos, trofeos y placas de madera, acrílico, cristal, vidrio o mármol; llaveros, medallas "
+    "y pines de madera o acrílico; letreros y señalética de acrílico o madera; timbres de goma; souvenirs, cajas "
+    "y regalos personalizados; vasos, copas, botellas, tazones o termos grabados; placas de aluminio anodizado "
+    "grabadas; artículos de cuero grabados; invitaciones y tarjetas cortadas.\n"
+    "l=false si: hay que CORTAR, fundir o acuñar metal (placas de bronce fundido, medallas acuñadas, letras "
+    "metálicas), el material es PVC o vinilo (el láser CO2 no debe cortarlos: gases tóxicos) o policarbonato, "
+    "lo pedido es impresión a color, sublimación, serigrafía o bordado, o son productos de catálogo armados "
+    "donde el grabado es una parte menor (trofeos de copa metálica, muebles, equipos). Ante duda real sobre el "
+    "material, l=false y q=true. l no cambia v.\n"
     "Responde SOLO un arreglo JSON, una entrada por licitación ({n} en total):\n"
     '[{{"c":"código","v":true,"q":false,"l":false,"s":0,"r":"razón","e":"cita"}}]\n'
     "Licitaciones:\n{datos}")
@@ -1522,10 +1529,14 @@ def evaluar_ia(candidatos, cache):
     _rx = re.compile(r"pvc|anat[oó]m|fantom|sin material|falta de detalle|ante duda|sin detalle|insumo|material no|no especifica|condon|condón|galvan", re.I)
     for _c in [c for c, e in cache.items() if not e.get("v") and e.get("pv") != EVAL_VERSION and _rx.search(e.get("r") or "")]:
         del cache[_c]
-    # Grupo láser R1: los "no viable" evaluados antes del campo l, cuyo motivo es un material que corta/graba
-    # el láser, se reevalúan para saber si irían en ese grupo.
-    _rxl = re.compile(r"madera|acr[ií]lic|cuero|mdf|terciad|grab|durolac|placa|plancha|l[aá]ser", re.I)
-    for _c in [c for c, e in cache.items() if not e.get("v") and "l" not in e and not e.get("u") and _rxl.search(e.get("r") or "")]:
+    # Grupo láser R1 (regla CO2 completa, lv=2): los "no viable" evaluados con una regla de láser anterior, cuyo
+    # motivo menciona un material que el CO2 corta o graba, se reevalúan una vez.
+    _rxl = re.compile(r"madera|acr[ií]lic|cuero|mdf|terciad|grab|durolac|placa|plancha|l[aá]ser|cristal|vidrio|k9|"
+                      r"piedra|m[aá]rmol|granito|pizarra|cer[aá]mic|azulejo|porcelana|corcho|bamb[uú]|goma|timbre|"
+                      r"tela|fieltro|papel|cart[oó]n|cartulina|\beva\b|anodizad|aluminio|acero|metal|vaso|copa|botella|"
+                      r"taz[oó]n|termo|espejo|tarjeta|invitaci", re.I)
+    for _c in [c for c, e in cache.items() if not e.get("v") and not e.get("l") and not e.get("u")
+               and e.get("lv") != 2 and _rxl.search((e.get("r") or "") + " " + (e.get("e") or ""))]:
         del cache[_c]
     # Lo que el usuario marcó en la app manda: no se gasta IA en esos códigos.
     for e in EJEMPLOS_USUARIO:
@@ -1556,7 +1567,7 @@ def evaluar_ia(candidatos, cache):
                 cod = e.get("c") or e.get("codigo")
                 if not cod: continue
                 _v = bool(e.get("v", e.get("viable")))
-                cache[cod] = {"v": _v, "q": bool(e.get("q")) and not _v, "l": bool(e.get("l")),
+                cache[cod] = {"v": _v, "q": bool(e.get("q")) and not _v, "l": bool(e.get("l")), "lv": 2,
                               "s": max(0, min(100, int(e.get("s", e.get("score", 0)) or 0))),
                               "r": str(e.get("r", e.get("razon", "")))[:150],
                               "e": str(e.get("e") or "")[:160],
@@ -1589,7 +1600,7 @@ PROMPT_TRIAGE = (
     "fantomas de entrenamiento, soportes, carcasas, organizadores, exhibidores, trofeos, galvanos, "
     "medallas, llaveros, placas y letreros, material didáctico, juguetes y juegos terapéuticos, timbres y "
     "piezas plásticas a medida. Incluye también lo que se haría con un láser CO2 (corte y grabado de madera, "
-    "MDF, acrílico, cuero, durolac; no vidrio ni cristal): galvanos y placas de madera o acrílico, llaveros, "
+    "MDF, acrílico, cuero, goma, tela, papel; grabado de cristal, vidrio, piedra, cerámica y metal anodizado): galvanos y placas, trofeos de cristal, llaveros, timbres, vasos grabados, "
     "letreros, souvenirs, grabados. Incluye un proceso solo si una parte importante de lo pedido son piezas "
     "que se imprimen en 3D o se cortan/graban con láser; si es mayormente un producto industrial de catálogo, "
     "descártalo.\n"
@@ -2133,7 +2144,7 @@ def main():
         for r in _sin:
             r["sin_evaluar"] = True
         registros = _viables + _las + _rev + _sin
-        print(f"Feed curado: {len(_viables)} viables 3D + {len(_las)} láser R1 + {len(_rev)} a revisar + "
+        print(f"Feed curado: {len(_viables)} viables 3D + {len(_las)} BAMBU R1 (láser) + {len(_rev)} a revisar + "
               f"{len(_sin)} sin evaluar (de {_n0} candidatos; topes "
               f"{MAX_VIABLES_FEED}/{MAX_LASER_FEED}/{MAX_REVISAR_FEED}/{MAX_SIN_EVALUAR})")
     if len(registros) > MAX_ITEMS_FEED:
@@ -2179,6 +2190,9 @@ def main():
         nuevos_codigos = set(cache.keys()) - pre_eval
         viables = [r for r in registros if r.get("ia", {}).get("v")]
         viables.sort(key=lambda r: -(r.get("ia", {}).get("s") or 0))
+        # BAMBU R1 (láser CO2): sección aparte en el aviso, igual que en la app.
+        r1 = [r for r in registros if (r.get("ia") or {}).get("l") and not (r.get("ia") or {}).get("v")]
+        r1.sort(key=lambda r: -(r.get("ia", {}).get("s") or 0))
 
         def _link(r):
             url = r.get("ficha_publica") or ""
@@ -2200,8 +2214,9 @@ def main():
 
         hoy_txt = dt.date.today().strftime("%d-%m-%Y")
         lineas = [f"🦊 <b>Mercado Público — {hoy_txt}</b>",
-                  f"Revisados {len(por_codigo):,} procesos + {lic_stats['activas']:,} licitaciones → "
-                  f"{len(registros)} oportunidades, ⭐ {len(viables)} viables".replace(",", ".")]
+                  (f"Revisados {len(por_codigo):,} procesos + {lic_stats['activas']:,} licitaciones → "
+                  f"{len(registros)} oportunidades · ⭐ {len(viables)} viables 3D"
+                  + (f" · 🔥 {len(r1)} BAMBU R1" if r1 else "")).replace(",", ".")]
 
         nuevas = [r for r in viables if r["codigo"] in nuevos_codigos]
         if nuevas:
@@ -2228,6 +2243,20 @@ def main():
                 s = r.get("ia", {}).get("s", 0)
                 lineas.append(f"• [{s}] {_link(r)} — {_monto(r)} · cierra {str(r.get('fecha_cierre') or '')[:10]}")
 
+        if r1:
+            r1_nuevas = [r for r in r1 if r["codigo"] in nuevos_codigos]
+            r1_urg = [r for r in r1 if r["codigo"] not in nuevos_codigos
+                      and (_dias(r) is not None and _dias(r) <= 2)]
+            r1_lista = r1_nuevas + r1_urg if (r1_nuevas or r1_urg) else r1
+            lineas.append("")
+            lineas.append(f"🔥 <b>BAMBU R1 — láser CO2 ({len(r1)}{', ' + str(len(r1_nuevas)) + ' nuevas' if r1_nuevas else ''}):</b>")
+            for r in r1_lista[:15]:
+                s_ = r.get("ia", {}).get("s", 0)
+                d = _dias(r)
+                cuando = (" · cierra HOY" if d is not None and d < 1 else " · cierra mañana" if d is not None and d <= 2 else "")
+                nuevo = "🆕 " if r["codigo"] in nuevos_codigos else ""
+                lineas.append(f"• {nuevo}[{s_}] {_link(r)} — {_monto(r)}{cuando}")
+
         try:
             ayer = (dt.date.today() - dt.timedelta(days=1)).isoformat()
             res_items = [x for x in (cargar_resultados().get("items") or [])
@@ -2250,7 +2279,8 @@ def main():
             ok_tg = notificar_telegram(txt_tg)
             print(f"Telegram: {'enviado' if ok_tg else 'falló'}")
         if MAIL_USER and MAIL_PASS:
-            asunto = f"🦊 Mercado Público: {len(nuevas)} nuevas, {len(viables)} viables · {hoy_txt}"
+            asunto = (f"🦊 Mercado Público: {len(nuevas)} nuevas, {len(viables)} viables"
+                      + (f", {len(r1)} BAMBU R1" if r1 else "") + f" · {hoy_txt}")
             ok_mail = notificar_correo(asunto, "<br>".join(lineas))
         print(f"Correo: {'enviado' if ok_mail else 'falló'}")
 
