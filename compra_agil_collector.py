@@ -98,7 +98,7 @@ MAX_VIABLES_FEED = int(_CFG.get("max_viables_feed", 30))
 # Si la IA no pudo evaluar (sin créditos, errores), los mejores sin evaluar se publican marcados "sin_evaluar".
 MAX_SIN_EVALUAR = int(_CFG.get("max_sin_evaluar", 60))
 # Casos dudosos (sin material, detalle en adjunto ilegible): se publican marcados "revisar" para que decida el usuario.
-MAX_REVISAR_FEED = int(_CFG.get("max_revisar_feed", 40))
+MAX_REVISAR_FEED = int(_CFG.get("max_revisar_feed", 60))
 # Grupo "BAMBU R1": lo que no se imprime en 3D pero sí se haría con un láser CO2 (Bambu Lab R1).
 MAX_LASER_FEED = int(_CFG.get("max_laser_feed", 30))
 # Marcas del usuario desde la app ("la hago" / "no la hago"): mandan sobre la IA y le sirven de ejemplos.
@@ -2133,7 +2133,13 @@ def main():
         for r in _las:
             r["laser_r1"] = True
         _rev = [r for r in registros if r.get("ia") and not r["ia"].get("v") and r["ia"].get("q") and not r["ia"].get("l")]
-        _rev.sort(key=lambda r: -((r.get("ia") or {}).get("s") or 0))
+        # Primero los dudosos que piden algo del rubro (fantoma, anatómico, galvano…) en el título o en los
+        # productos, aunque la IA les haya dado puntaje bajo por venir mezclados con otras cosas.
+        def _rubro(r):
+            txt = " ".join([r.get("nombre") or ""] + [f"{p.get('nombre') or ''} {p.get('descripcion') or ''}"
+                                                       for p in (r.get("productos") or [])])
+            return bool(r.get("desc_match")) or _tiene_fuerte(_norm(txt))
+        _rev.sort(key=lambda r: (not _rubro(r), -((r.get("ia") or {}).get("s") or 0)))
         _rev = _rev[:MAX_REVISAR_FEED]
         for r in _rev:
             r["revisar"] = True
