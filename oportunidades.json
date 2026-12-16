@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-15T23:40:47Z",
-  "total": 124,
+  "generado": "2026-12-16T13:42:30Z",
+  "total": 125,
   "palabras_clave": [
     "anatómico",
     "fantoma",
@@ -43,86 +43,62 @@
     "max_detalle": 300,
     "max_eval_ia": 200
   },
-  "recolectados_total": 2960,
+  "recolectados_total": 102,
   "descartados": {
-    "cerradas": 2,
-    "blacklist": 625,
-    "sin_match": 5700,
-    "rescatados_triage": 52,
-    "rescatados_descripcion": 45
+    "cerradas": 4,
+    "blacklist": 374,
+    "sin_match": 3370,
+    "rescatados_triage": 0,
+    "rescatados_descripcion": 0
   },
-  "recuperados_feed_anterior": 4,
+  "recuperados_feed_anterior": 79,
   "triage_ia": {
-    "revisados": 2324,
-    "nuevos": 2324,
-    "rescatados": 52,
+    "revisados": 0,
+    "nuevos": 0,
+    "rescatados": 0,
     "errores": 0,
     "completo": true,
     "habilitado": true
   },
   "revision_descripcion": {
-    "pendientes": 1792,
-    "revisadas": 460,
-    "coinciden": 45,
-    "errores": 20
+    "pendientes": 0,
+    "revisadas": 0,
+    "coinciden": 0,
+    "errores": 0
   },
   "barrido": {
-    "modo": "incremental",
-    "inicio_cl": "2026-12-15 16:20",
-    "desde": "2026-12-14 07:43",
-    "paginas": 210,
-    "motivo": "incremental",
-    "minutos": 49.1,
+    "modo": "completo",
+    "inicio_cl": "2026-12-16 08:38",
+    "desde": null,
+    "paginas": 0,
+    "motivo": "el barrido anterior quedó cortado por fallas de la API",
+    "minutos": 11.8,
     "cortado": true,
     "paginas_fallidas": [
-      90,
-      107,
-      109,
-      110,
-      111,
-      139,
-      161,
-      162,
-      163,
-      164,
-      213,
-      221,
-      222,
-      224,
-      225,
-      226,
-      227,
-      228
+      1,
+      2,
+      3,
+      4,
+      5
     ]
   },
-  "sugerencias_keywords": [
-    {
-      "t": "materiales asignatura matematicas",
-      "n": 1,
-      "ej": [
-        {
-          "c": "1126922-1236-COT26",
-          "n": "MATERIALES ASIGNATURA MATEMATICAS ESCUELA BASICA FRESIA"
-        }
-      ]
-    }
-  ],
+  "sugerencias_keywords": [],
   "licitaciones": {
-    "activas": 3830,
+    "activas": 3841,
     "candidatas": 60,
     "incluidas": 57,
     "habilitadas": true,
     "con_ticket": true
   },
   "historico_precios": {
-    "items": 10825,
+    "items": 10900,
     "dias_cubiertos": 365,
     "dias_pendientes": 0
   },
   "eval_ia": {
-    "evaluados_total": 6893,
-    "nuevos_esta_corrida": 175,
-    "errores": 1,
+    "evaluados_total": 6919,
+    "nuevos_esta_corrida": 26,
+    "errores": 0,
     "server_side": true
   },
   "items": [
@@ -282,66 +258,6 @@
       }
     },
     {
-      "codigo": "3226-17-COT26",
-      "tipo": "compra_agil",
-      "nombre": "ADQUISICIÓN DE TROFEOS Y MEDALLAS PARA LA REGATA FRUTILLAR ARMADA DE CHILE 2027",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "SECRETARIA GENERAL DE LA ARMADA",
-      "rut_organismo": "61.102.141-0",
-      "unidad_compra": "SECRETARIA GENERAL DE LA ARMADA",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 1900000,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 15:44",
-      "fecha_cierre": "2026-12-17 08:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "medalla",
-        "trofeo"
-      ],
-      "total_ofertas": 2,
-      "productos": [
-        {
-          "nombre": "Trofeos",
-          "descripcion": "MEDALLAS Y TROFEOS DE ACUERDO A LO INDICADO EN TÉRMINOS DE REFERENCIA N° 3226-17-COT26 ADJUNTOS EN SOLICITUD DE COTIZACIÓN. PROVEEDORES QUE COTICEN DEBERÁN HACERLO EN ORDEN A LO SEÑALADO EN TÉRMINOS DE REFERENCIA ADJUNTOS.",
-          "cantidad": 1,
-          "unidad": "EA",
-          "categoria": "49101702"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "DD70572C-DB04-4789-9454-EF849EC8D2CD",
-          "nombre": "3226-17-COT26.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3226-17-COT26/3226-17-COT26.pdf",
-          "tipo": "pdf"
-        }
-      ],
-      "descripcion": "Efectuar la adquisición de Trofeos y Medallas para la Regata Frutillar Armada de Chile 2026, con el propósito de externalizar a la Institución con la comunidad.",
-      "direccion_entrega": "ZENTENO 45 , PISO 7 SANTIAGO.",
-      "plazo_entrega_dias": 3,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=3226-17-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=3226-17-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 78,
-      "ia": {
-        "v": true,
-        "q": false,
-        "l": false,
-        "lv": 2,
-        "s": 55,
-        "r": "Trofeos y medallas sin material especificado: se asume plástico; plazo corto",
-        "e": "MEDALLAS Y TROFEOS DE ACUERDO A LO INDICADO EN TÉRMINOS DE REFERENCIA N° 3226-17-COT26",
-        "t": 1797377860252,
-        "pv": 4
-      }
-    },
-    {
       "codigo": "3705-561-COT26",
       "tipo": "compra_agil",
       "nombre": "ADQUISICIÓN DE PREMIOS PARA DESAFIOS PIEDRA DEL AGUILA, SP 24948",
@@ -452,60 +368,52 @@
         "e": "60x Medallas [MEDALLAS DE 7 CMS DOBLE CAPA DE ACUERDO A LO DETALLADO",
         "t": 1797377993998,
         "pv": 4
-      }
+      },
+      "recuperado_corrida_anterior": true
     },
     {
-      "codigo": "3841-144-COT26",
+      "codigo": "3226-17-COT26",
       "tipo": "compra_agil",
-      "nombre": "PREMIOS ACTIVIDADES DEPORTIVAS",
+      "nombre": "ADQUISICIÓN DE TROFEOS Y MEDALLAS PARA LA REGATA FRUTILLAR ARMADA DE CHILE 2027",
       "estado": "publicada",
       "estado_glosa": "Publicada",
-      "organismo": "I MUNICIPALIDAD DE PEMUCO",
-      "rut_organismo": "69.141.600-3",
-      "unidad_compra": "I MUNICIPALIDAD DE PEMUCO",
+      "organismo": "SECRETARIA GENERAL DE LA ARMADA",
+      "rut_organismo": "61.102.141-0",
+      "unidad_compra": "SECRETARIA GENERAL DE LA ARMADA",
       "region": null,
       "region_nombre": null,
-      "monto_clp": 2629000,
+      "monto_clp": 1900000,
       "moneda": "CLP",
-      "fecha_publicacion": "2026-12-14 09:50",
-      "fecha_cierre": "2026-12-16 09:00",
+      "fecha_publicacion": "2026-12-15 15:44",
+      "fecha_cierre": "2026-12-17 08:00",
       "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [],
-      "total_ofertas": 0,
+      "palabras_clave_match": [
+        "medalla",
+        "trofeo"
+      ],
+      "total_ofertas": 2,
       "productos": [
         {
           "nombre": "Trofeos",
-          "descripcion": "SE CONTEMPLA LA ADQUISICION DE PREMIOS SEGUN ANEXO ADJUNTO",
+          "descripcion": "MEDALLAS Y TROFEOS DE ACUERDO A LO INDICADO EN TÉRMINOS DE REFERENCIA N° 3226-17-COT26 ADJUNTOS EN SOLICITUD DE COTIZACIÓN. PROVEEDORES QUE COTICEN DEBERÁN HACERLO EN ORDEN A LO SEÑALADO EN TÉRMINOS DE REFERENCIA ADJUNTOS.",
           "cantidad": 1,
-          "unidad": "GL",
+          "unidad": "EA",
           "categoria": "49101702"
         }
       ],
       "adjuntos": [
         {
-          "id": "E263CB5F-EA4A-473F-B4DE-1DEAD8CF37CE",
-          "nombre": "Premios.xlsx",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3841-144-COT26/Premios.xlsx",
-          "tipo": "xlsx"
-        },
-        {
-          "id": "397E57FE-E5EF-4D60-90D2-825F86B17031",
-          "nombre": "TR, Premios Campeonato Comunal de Fútbol 2026.doc",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3841-144-COT26/TR%2C%20Premios%20Campeonato%20Comunal%20de%20F%C3%BAtbol%202026.doc",
-          "tipo": "doc"
-        },
-        {
-          "id": "2AB15A6D-221F-4F34-8DAC-65452C27BEF4",
-          "nombre": "multas-sanciones-procedimientos.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3841-144-COT26/multas-sanciones-procedimientos.pdf",
+          "id": "DD70572C-DB04-4789-9454-EF849EC8D2CD",
+          "nombre": "3226-17-COT26.pdf",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3226-17-COT26/3226-17-COT26.pdf",
           "tipo": "pdf"
         }
       ],
-      "descripcion": "SE CONTEMPLA LA ADQUISICION DE PREMIOS PARA ACTIVIDADES DEPORTIVAS",
-      "direccion_entrega": "SAN MARTIN 498",
+      "descripcion": "Efectuar la adquisición de Trofeos y Medallas para la Regata Frutillar Armada de Chile 2026, con el propósito de externalizar a la Institución con la comunidad.",
+      "direccion_entrega": "ZENTENO 45 , PISO 7 SANTIAGO.",
       "plazo_entrega_dias": 3,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=3841-144-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=3841-144-COT26",
+      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=3226-17-COT26",
+      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=3226-17-COT26",
       "prefiltro": {
         "pasa": true,
         "razon": ""
@@ -517,12 +425,70 @@
         "l": false,
         "lv": 2,
         "s": 55,
-        "r": "Trofeos: producto típicamente de plástico, fabricable en impresión 3D",
-        "e": "1x Trofeos [SE CONTEMPLA LA ADQUISICION DE PREMIOS SEGUN ANEXO ADJUNTO]",
-        "t": 1797271236739,
+        "r": "Trofeos y medallas sin material especificado: se asume plástico; plazo corto",
+        "e": "MEDALLAS Y TROFEOS DE ACUERDO A LO INDICADO EN TÉRMINOS DE REFERENCIA N° 3226-17-COT26",
+        "t": 1797377860252,
         "pv": 4
+      }
+    },
+    {
+      "codigo": "1282238-104-COT26",
+      "tipo": "compra_agil",
+      "nombre": "ADQUISICION DE FIGURAS 3D CINE COMUNITARIO",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": "CORPORACION CULTURAL MUNICIPAL DE COYHAIQUE",
+      "rut_organismo": "73.921.100-K",
+      "unidad_compra": "CORPORACION CULTURAL MUNICIPAL DE COYHAIQUE",
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": 465000,
+      "moneda": "CLP",
+      "fecha_publicacion": "2026-12-14 17:17",
+      "fecha_cierre": "2026-12-16 17:42",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [
+        "3d"
+      ],
+      "total_ofertas": 1,
+      "productos": [
+        {
+          "nombre": "Productos de artesanía multicultural",
+          "descripcion": "Adquisición de 240 figuras impresas en 3D de personajes principales y secundarios de la película Avengers: Doomsday (120 unidades de 4 cm y 120 unidades de 5 cm). Cada unidad debe incluir base y placa identificatoria con los logos de la película y del Cine Comunitario. \nCriterio clave de evaluación: tiempo de entrega.\n SE ADJUNTA LAS ESPECIFICACIONES TECNICAS DE LA COMPRA",
+          "cantidad": 1,
+          "unidad": "EA",
+          "categoria": "60124102"
+        }
+      ],
+      "adjuntos": [
+        {
+          "id": "6A32090D-37CE-4B72-B588-AB4B3BC75288",
+          "nombre": "2. ESPECIFICACIONES TECNICAS Y ADMINISTRATIVAS llaveros.pdf",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1282238-104-COT26/2.%20ESPECIFICACIONES%20TECNICAS%20Y%20ADMINISTRATIVAS%20llaveros.pdf",
+          "tipo": "pdf"
+        }
+      ],
+      "descripcion": "Adquisición de 240 figuras impresas en 3D de personajes principales y secundarios de la película Avengers: Doomsday (120 unidades de 4 cm y 120 unidades de 5 cm). Cada unidad debe incluir base y placa identificatoria con los logos de la película y del Cine Comunitario. \nCriterio clave de evaluación: tiempo de entrega.",
+      "direccion_entrega": "EUSEBIO LILLO #23",
+      "plazo_entrega_dias": 1,
+      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=1282238-104-COT26",
+      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=1282238-104-COT26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
       },
-      "recuperado_corrida_anterior": true
+      "score_heuristico": 68,
+      "ia": {
+        "v": true,
+        "q": false,
+        "l": false,
+        "lv": 2,
+        "s": 55,
+        "r": "240 figuras 3D de plástico con base; producible en FDM o resina",
+        "e": "Adquisición de 240 figuras impresas en 3D de personajes principales y secundarios",
+        "t": 1797428545755,
+        "pv": 4
+      }
     },
     {
       "codigo": "5178-6058-COT26",
@@ -631,7 +597,8 @@
         "e": "30x Cubiertas y cajas de plástico",
         "t": 1797377993998,
         "pv": 4
-      }
+      },
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "1233833-129-COT26",
@@ -782,7 +749,8 @@
         "e": "Jarra Medidora Plástica Transparente: REQUERIMIENTOS EN ANEXO ADJUNTO.",
         "t": 1797378022774,
         "pv": 4
-      }
+      },
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "1126922-1236-COT26",
@@ -874,7 +842,8 @@
         "e": "20x Bloques geométricos [CAJAS DE BLOQUES DE BASE 10 (SE ADJUNTA IMÁGEN)]",
         "t": 1797378022774,
         "pv": 4
-      }
+      },
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "4105-791-COT26",
@@ -1001,7 +970,7 @@
         "pasa": true,
         "razon": ""
       },
-      "score_heuristico": 68,
+      "score_heuristico": 58,
       "ia": {
         "v": false,
         "q": false,
@@ -1202,70 +1171,71 @@
         "t": 1797378022774,
         "pv": 4
       },
-      "laser_r1": true
+      "laser_r1": true,
+      "recuperado_corrida_anterior": true
     },
     {
-      "codigo": "2360-577-COT26",
+      "codigo": "2102-640-COT26",
       "tipo": "compra_agil",
-      "nombre": "ADQUISICION DE LETRERO CONVENIO EQUIDAD SALUD RURAL",
+      "nombre": "LETRERO ACRILICO CON DISEÑO PARCIALIZADO",
       "estado": "publicada",
       "estado_glosa": "Publicada",
-      "organismo": "I MUNICIPALIDAD DE TALCAHUANO",
-      "rut_organismo": "69.150.800-5",
-      "unidad_compra": "DISAM",
+      "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE LEBU",
+      "rut_organismo": "61.602.212-1",
+      "unidad_compra": "Hospital Lebu",
       "region": null,
       "region_nombre": null,
-      "monto_clp": 325000,
+      "monto_clp": 170765,
       "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 16:42",
-      "fecha_cierre": "2026-12-17 09:00",
+      "fecha_publicacion": "2026-12-15 15:57",
+      "fecha_cierre": "2026-12-16 16:00",
       "fecha_ultimo_cambio": null,
       "palabras_clave_match": [
         "letrero"
       ],
-      "total_ofertas": 1,
+      "total_ofertas": 2,
       "productos": [
         {
-          "nombre": "Impresión promocional o publicitaria",
-          "descripcion": "LETRERO/CUADRO ACRILICO DE 100 X 50 CM. INCLUYE DISEÑO/DIAGRAMACIÓN Y 4 PERNOS EMBELLECEDORES. SE ADJUNTA IMAGEN.",
-          "cantidad": 3,
+          "nombre": "Letreros publicitarios",
+          "descripcion": "Letrero acrílico con diseño personalizado de 80 cm x 130 cm, SEGUN DOCUMENTO ADJUNTO",
+          "cantidad": 1,
           "unidad": "EA",
-          "categoria": "82121505"
+          "categoria": "82101501"
         }
       ],
       "adjuntos": [
         {
-          "id": "43E740C6-E4CA-42D8-8B7F-83E2D111CD6E",
-          "nombre": "Memorias de Tumbes - 100x50 cm.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/2360-577-COT26/Memorias%20de%20Tumbes%20-%20100x50%20cm.pdf",
+          "id": "18CDF83A-00F7-4728-ADC5-840CBD58907C",
+          "nombre": "_AYÚDANOS A CATEGORIZAR TU URGENCIA (1).pdf",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/2102-640-COT26/_AY%C3%9ADANOS%20A%20CATEGORIZAR%20TU%20URGENCIA%20%281%29.pdf",
           "tipo": "pdf"
         },
         {
-          "id": "4B90904B-21F0-49FB-A0D0-54EBA0B9F9F4",
-          "nombre": "Memorias de Tumbes - 150 dpi.png",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/2360-577-COT26/Memorias%20de%20Tumbes%20-%20150%20dpi.png",
-          "tipo": "png"
+          "id": "E8B35BE9-6B84-4E68-B8B7-B5B299578D94",
+          "nombre": "ANEXO TECNICO LETRERO ACRILICO CATEGORIZACION.docx",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/2102-640-COT26/ANEXO%20TECNICO%20LETRERO%20ACRILICO%20CATEGORIZACION.docx",
+          "tipo": "docx"
         }
       ],
-      "descripcion": "ADQUISICION DE LETRERO CONVENIO EQUIDAD SALUD RURAL. SE ADJUNTA ESPECIFICACIONES TÉCNICAS.",
-      "direccion_entrega": "BULNES N° 266 TALCAHUANO CENTRO",
+      "descripcion": "Se solicita a los proveedores adjuntar ficha técnica o cotización detallada, fotografía. (*) Despacho al establecimiento. ",
+      "direccion_entrega": "DR OCTAVIO ORELLANA 54",
       "plazo_entrega_dias": 3,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=2360-577-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=2360-577-COT26",
+      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=2102-640-COT26",
+      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=2102-640-COT26",
       "prefiltro": {
         "pasa": true,
         "razon": ""
       },
-      "score_heuristico": 64,
+      "score_heuristico": 48,
       "ia": {
         "v": false,
         "q": false,
         "l": true,
         "lv": 2,
-        "s": 25,
-        "r": "Letrero acrílico: material no imprimible, pero el láser CO2 lo corta",
-        "e": "3x Impresión promocional o publicitaria [LETRERO/CUADRO ACRILICO DE 100 X 50 CM.",
-        "t": 1797377884190,
+        "s": 30,
+        "r": "Letrero de acrílico: material excluido, pero grabable/cortable con láser",
+        "e": "Letrero acrílico con diseño personalizado de 80 cm x 130 cm",
+        "t": 1797428545755,
         "pv": 4
       },
       "laser_r1": true
@@ -1339,6 +1309,72 @@
         "s": 25,
         "r": "Galvanos de acrílico: material no imprimible, láser CO2 lo graba y corta",
         "e": "6x Galvanos [Galvanos, 10*16cm aproximadamente, material de acrílico",
+        "t": 1797377884190,
+        "pv": 4
+      },
+      "laser_r1": true
+    },
+    {
+      "codigo": "2360-577-COT26",
+      "tipo": "compra_agil",
+      "nombre": "ADQUISICION DE LETRERO CONVENIO EQUIDAD SALUD RURAL",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": "I MUNICIPALIDAD DE TALCAHUANO",
+      "rut_organismo": "69.150.800-5",
+      "unidad_compra": "DISAM",
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": 325000,
+      "moneda": "CLP",
+      "fecha_publicacion": "2026-12-15 16:42",
+      "fecha_cierre": "2026-12-17 09:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [
+        "letrero"
+      ],
+      "total_ofertas": 1,
+      "productos": [
+        {
+          "nombre": "Impresión promocional o publicitaria",
+          "descripcion": "LETRERO/CUADRO ACRILICO DE 100 X 50 CM. INCLUYE DISEÑO/DIAGRAMACIÓN Y 4 PERNOS EMBELLECEDORES. SE ADJUNTA IMAGEN.",
+          "cantidad": 3,
+          "unidad": "EA",
+          "categoria": "82121505"
+        }
+      ],
+      "adjuntos": [
+        {
+          "id": "43E740C6-E4CA-42D8-8B7F-83E2D111CD6E",
+          "nombre": "Memorias de Tumbes - 100x50 cm.pdf",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/2360-577-COT26/Memorias%20de%20Tumbes%20-%20100x50%20cm.pdf",
+          "tipo": "pdf"
+        },
+        {
+          "id": "4B90904B-21F0-49FB-A0D0-54EBA0B9F9F4",
+          "nombre": "Memorias de Tumbes - 150 dpi.png",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/2360-577-COT26/Memorias%20de%20Tumbes%20-%20150%20dpi.png",
+          "tipo": "png"
+        }
+      ],
+      "descripcion": "ADQUISICION DE LETRERO CONVENIO EQUIDAD SALUD RURAL. SE ADJUNTA ESPECIFICACIONES TÉCNICAS.",
+      "direccion_entrega": "BULNES N° 266 TALCAHUANO CENTRO",
+      "plazo_entrega_dias": 3,
+      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=2360-577-COT26",
+      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=2360-577-COT26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 54,
+      "ia": {
+        "v": false,
+        "q": false,
+        "l": true,
+        "lv": 2,
+        "s": 25,
+        "r": "Letrero acrílico: material no imprimible, pero el láser CO2 lo corta",
+        "e": "3x Impresión promocional o publicitaria [LETRERO/CUADRO ACRILICO DE 100 X 50 CM.",
         "t": 1797377884190,
         "pv": 4
       },
@@ -1491,7 +1527,8 @@
         "t": 1797378046257,
         "pv": 4
       },
-      "laser_r1": true
+      "laser_r1": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "892433-6-COT26",
@@ -1552,6 +1589,60 @@
         "pv": 4
       },
       "laser_r1": true
+    },
+    {
+      "codigo": "4301-84-LE26",
+      "tipo": "licitacion",
+      "nombre": "Señalética Borde Humedal Urbano La Laguna y Estero",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": "I MUNICIPALIDAD DE ZAPALLAR",
+      "rut_organismo": "69.050.400-6",
+      "unidad_compra": "IMUNI_ ZAPALLAR",
+      "region": 5,
+      "region_nombre": "Valparaíso",
+      "monto_clp": 17284679,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-28 15:30:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [
+        "señalética"
+      ],
+      "total_ofertas": null,
+      "productos": [
+        {
+          "nombre": "Letreros",
+          "descripcion": "Señalética para el Borde del Humedal Urbano La Laguna y Estero Catapilco, comuna de Zapallar",
+          "cantidad": 1.0,
+          "unidad": "Global",
+          "categoria": "55121727"
+        }
+      ],
+      "adjuntos": [],
+      "descripcion": "Señalética para el Borde del Humedal Urbano La Laguna y Estero Catapilco, comuna de Zapallar",
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4301-84-LE26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=4301-84-LE26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 53,
+      "tipo_licitacion": "LE",
+      "ia": {
+        "v": false,
+        "q": true,
+        "l": false,
+        "lv": 2,
+        "s": 35,
+        "r": "Señalética de material no especificado, requiere revisión",
+        "e": "Señalética para el Borde del Humedal Urbano La Laguna y Estero Catapilco",
+        "t": 1797428545755,
+        "pv": 4
+      },
+      "revisar": true
     },
     {
       "codigo": "514848-739-COT26",
@@ -1688,7 +1779,8 @@
         "t": 1797377965620,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "2298-371-COT26",
@@ -1964,6 +2056,133 @@
         "t": 1797377860252,
         "pv": 4
       },
+      "revisar": true,
+      "recuperado_corrida_anterior": true
+    },
+    {
+      "codigo": "3901-232-COT26",
+      "tipo": "compra_agil",
+      "nombre": "SEÑALETICAS PARA ESPACIOS LIBRES (CONV PROMOCION SALUD)",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": "I MUNICIPALIDAD DE BULNES",
+      "rut_organismo": "69.141.200-8",
+      "unidad_compra": "DESAMU",
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": 260784,
+      "moneda": "CLP",
+      "fecha_publicacion": "2026-12-15 09:33",
+      "fecha_cierre": "2026-12-16 11:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [
+        "señalética"
+      ],
+      "total_ofertas": 1,
+      "productos": [
+        {
+          "nombre": "Letreros",
+          "descripcion": "AQUISICION DE 5 SEÑALETICAS PARA ESPACIOS PUBLICOS, CON PILAR Y KITS DE INSTALACION PARA CADA UNO.\n\n(Se adjunta archivo con detalle de requerimientos)",
+          "cantidad": 1,
+          "unidad": "GL",
+          "categoria": "55121727"
+        }
+      ],
+      "adjuntos": [
+        {
+          "id": "D13A1D6E-CD8E-49F3-AF53-9DAD9942AF46",
+          "nombre": "LETREROS_REQUERIMIENTOS.docx",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3901-232-COT26/LETREROS_REQUERIMIENTOS.docx",
+          "tipo": "docx"
+        }
+      ],
+      "descripcion": "Se adjunta archivo con detalle de requerimientos",
+      "direccion_entrega": "CARLOS PALACIOS 560",
+      "plazo_entrega_dias": 5,
+      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=3901-232-COT26",
+      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=3901-232-COT26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 78,
+      "ia": {
+        "v": false,
+        "q": true,
+        "l": false,
+        "lv": 2,
+        "s": 20,
+        "r": "Señaléticas con pilar y kits de instalación: material no especificado",
+        "e": "AQUISICION DE 5 SEÑALETICAS PARA ESPACIOS PUBLICOS, CON PILAR",
+        "t": 1797377860252,
+        "pv": 4
+      },
+      "revisar": true
+    },
+    {
+      "codigo": "1072229-97-COT26",
+      "tipo": "compra_agil",
+      "nombre": "COMPRA DE MATERIAL DIDACTICO PROYECTO SUBVENCIÓN MUNICIPAL J.I. FUNDACION INTEGRA COMUNA DE COIHUECO.",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ",
+      "rut_organismo": "70.574.900-0",
+      "unidad_compra": "Regional Ñuble",
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": 3047559,
+      "moneda": "CLP",
+      "fecha_publicacion": "2026-12-14 17:04",
+      "fecha_cierre": "2026-12-16 12:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [
+        "didáctico"
+      ],
+      "total_ofertas": 4,
+      "productos": [
+        {
+          "nombre": "Juguetes didácticos",
+          "descripcion": "MATERIAL DIDACTICO DE ACUERDO A LO ESTABLECIDO EN DOCUMENTO ADJUNTO TERMINOS DE REFERENCIA ",
+          "cantidad": 139,
+          "unidad": "EA",
+          "categoria": "60141006"
+        }
+      ],
+      "adjuntos": [
+        {
+          "id": "9061D353-3B82-4E88-9146-0C4FE1705955",
+          "nombre": "TERMINOS DE REFERENCIA MATERIAL DIDACTICO 14-12 .pdf",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1072229-97-COT26/TERMINOS%20DE%20REFERENCIA%20MATERIAL%20DIDACTICO%2014-12%20.pdf",
+          "tipo": "pdf"
+        },
+        {
+          "id": "B7C22C48-3EC8-4B96-B0AD-4E2350A91681",
+          "nombre": "CERTIFICADO DE DISPONIBILIDAD PRESUPUESTARIA N° 12.pdf",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1072229-97-COT26/CERTIFICADO%20DE%20DISPONIBILIDAD%20PRESUPUESTARIA%20N%C2%B0%2012.pdf",
+          "tipo": "pdf"
+        }
+      ],
+      "descripcion": "Fundación Integra requiere la adquisición de material didáctico destinado a los Jardines Infantiles de la comuna de Coihueco, Región de Ñuble: Blanca Nieve y los 7 Enanitos, Semillita, Irene Cerda, Los Castorcitos, Mi Cabaña y Minas del Prado. La compra contempla un total de 139 productos, orientados a fortalecer los procesos educativos y pedagógicos desarrollados en los establecimientos.",
+      "direccion_entrega": "Arturo Prat 430, Chillán. Región de Ñuble",
+      "plazo_entrega_dias": 3,
+      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=1072229-97-COT26",
+      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=1072229-97-COT26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 73,
+      "ia": {
+        "v": false,
+        "q": true,
+        "l": false,
+        "lv": 2,
+        "s": 20,
+        "r": "139 productos didácticos según anexo no visible; material desconocido",
+        "e": "COMPRA DE MATERIAL DIDACTICO PROYECTO SUBVENCIÓN MUNICIPAL",
+        "t": 1797377860252,
+        "pv": 4
+      },
       "revisar": true
     },
     {
@@ -2230,7 +2449,7 @@
         "pasa": true,
         "razon": ""
       },
-      "score_heuristico": 78,
+      "score_heuristico": 68,
       "ia": {
         "v": false,
         "q": true,
@@ -2239,132 +2458,6 @@
         "s": 20,
         "r": "Mezcla de juguetes: títeres de poliéster, muñecas electrónicas y autos metálicos",
         "e": "Titeres de mano de poliéster con formas de animales variados",
-        "t": 1797377860252,
-        "pv": 4
-      },
-      "revisar": true
-    },
-    {
-      "codigo": "3901-232-COT26",
-      "tipo": "compra_agil",
-      "nombre": "SEÑALETICAS PARA ESPACIOS LIBRES (CONV PROMOCION SALUD)",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "I MUNICIPALIDAD DE BULNES",
-      "rut_organismo": "69.141.200-8",
-      "unidad_compra": "DESAMU",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 260784,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 09:33",
-      "fecha_cierre": "2026-12-16 11:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "señalética"
-      ],
-      "total_ofertas": 1,
-      "productos": [
-        {
-          "nombre": "Letreros",
-          "descripcion": "AQUISICION DE 5 SEÑALETICAS PARA ESPACIOS PUBLICOS, CON PILAR Y KITS DE INSTALACION PARA CADA UNO.\n\n(Se adjunta archivo con detalle de requerimientos)",
-          "cantidad": 1,
-          "unidad": "GL",
-          "categoria": "55121727"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "D13A1D6E-CD8E-49F3-AF53-9DAD9942AF46",
-          "nombre": "LETREROS_REQUERIMIENTOS.docx",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3901-232-COT26/LETREROS_REQUERIMIENTOS.docx",
-          "tipo": "docx"
-        }
-      ],
-      "descripcion": "Se adjunta archivo con detalle de requerimientos",
-      "direccion_entrega": "CARLOS PALACIOS 560",
-      "plazo_entrega_dias": 5,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=3901-232-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=3901-232-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 78,
-      "ia": {
-        "v": false,
-        "q": true,
-        "l": false,
-        "lv": 2,
-        "s": 20,
-        "r": "Señaléticas con pilar y kits de instalación: material no especificado",
-        "e": "AQUISICION DE 5 SEÑALETICAS PARA ESPACIOS PUBLICOS, CON PILAR",
-        "t": 1797377860252,
-        "pv": 4
-      },
-      "revisar": true
-    },
-    {
-      "codigo": "1072229-97-COT26",
-      "tipo": "compra_agil",
-      "nombre": "COMPRA DE MATERIAL DIDACTICO PROYECTO SUBVENCIÓN MUNICIPAL J.I. FUNDACION INTEGRA COMUNA DE COIHUECO.",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ",
-      "rut_organismo": "70.574.900-0",
-      "unidad_compra": "Regional Ñuble",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 3047559,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-14 17:04",
-      "fecha_cierre": "2026-12-16 12:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "didáctico"
-      ],
-      "total_ofertas": 4,
-      "productos": [
-        {
-          "nombre": "Juguetes didácticos",
-          "descripcion": "MATERIAL DIDACTICO DE ACUERDO A LO ESTABLECIDO EN DOCUMENTO ADJUNTO TERMINOS DE REFERENCIA ",
-          "cantidad": 139,
-          "unidad": "EA",
-          "categoria": "60141006"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "9061D353-3B82-4E88-9146-0C4FE1705955",
-          "nombre": "TERMINOS DE REFERENCIA MATERIAL DIDACTICO 14-12 .pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1072229-97-COT26/TERMINOS%20DE%20REFERENCIA%20MATERIAL%20DIDACTICO%2014-12%20.pdf",
-          "tipo": "pdf"
-        },
-        {
-          "id": "B7C22C48-3EC8-4B96-B0AD-4E2350A91681",
-          "nombre": "CERTIFICADO DE DISPONIBILIDAD PRESUPUESTARIA N° 12.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1072229-97-COT26/CERTIFICADO%20DE%20DISPONIBILIDAD%20PRESUPUESTARIA%20N%C2%B0%2012.pdf",
-          "tipo": "pdf"
-        }
-      ],
-      "descripcion": "Fundación Integra requiere la adquisición de material didáctico destinado a los Jardines Infantiles de la comuna de Coihueco, Región de Ñuble: Blanca Nieve y los 7 Enanitos, Semillita, Irene Cerda, Los Castorcitos, Mi Cabaña y Minas del Prado. La compra contempla un total de 139 productos, orientados a fortalecer los procesos educativos y pedagógicos desarrollados en los establecimientos.",
-      "direccion_entrega": "Arturo Prat 430, Chillán. Región de Ñuble",
-      "plazo_entrega_dias": 3,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=1072229-97-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=1072229-97-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 73,
-      "ia": {
-        "v": false,
-        "q": true,
-        "l": false,
-        "lv": 2,
-        "s": 20,
-        "r": "139 productos didácticos según anexo no visible; material desconocido",
-        "e": "COMPRA DE MATERIAL DIDACTICO PROYECTO SUBVENCIÓN MUNICIPAL",
         "t": 1797377860252,
         "pv": 4
       },
@@ -2428,7 +2521,8 @@
         "t": 1797377884190,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "2783-16-LE26",
@@ -2482,6 +2576,95 @@
         "r": "Mezcla de copas, medallas y trofeos con material incierto",
         "e": "Adquisición de copas, medallas, galvanos y trofeos",
         "t": 1797098586908,
+        "pv": 4
+      },
+      "revisar": true
+    },
+    {
+      "codigo": "552975-87-LE26",
+      "tipo": "licitacion",
+      "nombre": "ADQUISICIÓN DE MATERIAL DIDÁCTICO",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": "CORP DE DESARROLLO SOCIAL DE PROVIDENCIA",
+      "rut_organismo": "69.070.301-7",
+      "unidad_compra": "CDSP",
+      "region": 13,
+      "region_nombre": "Metropolitana",
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-21 15:00:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [
+        "didáctico"
+      ],
+      "total_ofertas": null,
+      "productos": [
+        {
+          "nombre": "Accesorios de material de estudio",
+          "descripcion": "Línea N°1 \"Juegos de Mesa y Estrategia\"",
+          "cantidad": 1.0,
+          "unidad": "Global",
+          "categoria": "60121604"
+        },
+        {
+          "nombre": "Accesorios de material de estudio",
+          "descripcion": "Línea N°2 \"Material Didáctico y Educativo\"",
+          "cantidad": 1.0,
+          "unidad": "Global",
+          "categoria": "60121604"
+        },
+        {
+          "nombre": "Accesorios de material de estudio",
+          "descripcion": "Línea N°3 \"Implementos de Integración Sensorial y Psicomotricidad\"",
+          "cantidad": 1.0,
+          "unidad": "Global",
+          "categoria": "60121604"
+        },
+        {
+          "nombre": "Accesorios de material de estudio",
+          "descripcion": "Línea N°4 \"Material de Apoyo Socioemocional y Convivencia Escolar\"",
+          "cantidad": 1.0,
+          "unidad": "Global",
+          "categoria": "60121604"
+        },
+        {
+          "nombre": "Accesorios de material de estudio",
+          "descripcion": "Línea N°5 \"Salud, Anatomía y Educación Sexual\"",
+          "cantidad": 1.0,
+          "unidad": "Global",
+          "categoria": "60121604"
+        },
+        {
+          "nombre": "Accesorios de material de estudio",
+          "descripcion": "Línea N°6 \"Equipamiento e insumos para el Aula\"",
+          "cantidad": 1.0,
+          "unidad": "Global",
+          "categoria": "60121604"
+        }
+      ],
+      "adjuntos": [],
+      "descripcion": "La Corporación de Desarrollo Social de Providencia, en adelante la “Corporación”, llama a licitación pública  ADQUISICIÓN DE MATERIAL DIDÁCTICO,  con el objetivo de proveer material didáctico de calidad que apoye y fortalezca los procesos de enseñanza-aprendizaje de los estudiantes de los establecimientos educacionales dependientes de la Corporación.",
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=552975-87-LE26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=552975-87-LE26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 58,
+      "tipo_licitacion": "LE",
+      "ia": {
+        "v": false,
+        "q": true,
+        "l": false,
+        "lv": 2,
+        "s": 20,
+        "r": "Licitación multilínea de material didáctico; sin detalle del valor 3D",
+        "e": "Línea N°5 \"Salud, Anatomía y Educación Sexual\"",
+        "t": 1796464288451,
         "pv": 4
       },
       "revisar": true
@@ -2555,96 +2738,8 @@
         "t": 1797377884190,
         "pv": 4
       },
-      "revisar": true
-    },
-    {
-      "codigo": "552975-87-LE26",
-      "tipo": "licitacion",
-      "nombre": "ADQUISICIÓN DE MATERIAL DIDÁCTICO",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "CORP DE DESARROLLO SOCIAL DE PROVIDENCIA",
-      "rut_organismo": "69.070.301-7",
-      "unidad_compra": "CDSP",
-      "region": 13,
-      "region_nombre": "Metropolitana",
-      "monto_clp": null,
-      "moneda": "CLP",
-      "fecha_publicacion": null,
-      "fecha_cierre": "2026-12-17 15:00:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "didáctico"
-      ],
-      "total_ofertas": null,
-      "productos": [
-        {
-          "nombre": "Accesorios de material de estudio",
-          "descripcion": "Línea N°1 \"Juegos de Mesa y Estrategia\"",
-          "cantidad": 1.0,
-          "unidad": "Global",
-          "categoria": "60121604"
-        },
-        {
-          "nombre": "Accesorios de material de estudio",
-          "descripcion": "Línea N°2 \"Material Didáctico y Educativo\"",
-          "cantidad": 1.0,
-          "unidad": "Global",
-          "categoria": "60121604"
-        },
-        {
-          "nombre": "Accesorios de material de estudio",
-          "descripcion": "Línea N°3 \"Implementos de Integración Sensorial y Psicomotricidad\"",
-          "cantidad": 1.0,
-          "unidad": "Global",
-          "categoria": "60121604"
-        },
-        {
-          "nombre": "Accesorios de material de estudio",
-          "descripcion": "Línea N°4 \"Material de Apoyo Socioemocional y Convivencia Escolar\"",
-          "cantidad": 1.0,
-          "unidad": "Global",
-          "categoria": "60121604"
-        },
-        {
-          "nombre": "Accesorios de material de estudio",
-          "descripcion": "Línea N°5 \"Salud, Anatomía y Educación Sexual\"",
-          "cantidad": 1.0,
-          "unidad": "Global",
-          "categoria": "60121604"
-        },
-        {
-          "nombre": "Accesorios de material de estudio",
-          "descripcion": "Línea N°6 \"Equipamiento e insumos para el Aula\"",
-          "cantidad": 1.0,
-          "unidad": "Global",
-          "categoria": "60121604"
-        }
-      ],
-      "adjuntos": [],
-      "descripcion": "La Corporación de Desarrollo Social de Providencia, en adelante la “Corporación”, llama a licitación pública  ADQUISICIÓN DE MATERIAL DIDÁCTICO,  con el objetivo de proveer material didáctico de calidad que apoye y fortalezca los procesos de enseñanza-aprendizaje de los estudiantes de los establecimientos educacionales dependientes de la Corporación.",
-      "direccion_entrega": null,
-      "plazo_entrega_dias": null,
-      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=552975-87-LE26",
-      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=552975-87-LE26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 48,
-      "tipo_licitacion": "LE",
-      "ia": {
-        "v": false,
-        "q": true,
-        "l": false,
-        "lv": 2,
-        "s": 20,
-        "r": "Licitación multilínea de material didáctico; sin detalle del valor 3D",
-        "e": "Línea N°5 \"Salud, Anatomía y Educación Sexual\"",
-        "t": 1796464288451,
-        "pv": 4
-      },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "2483-321-LE26",
@@ -2997,7 +3092,8 @@
         "t": 1797377860252,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "1271357-116-COT26",
@@ -3127,67 +3223,8 @@
         "t": 1797377884190,
         "pv": 4
       },
-      "revisar": true
-    },
-    {
-      "codigo": "3299-345-COT26",
-      "tipo": "compra_agil",
-      "nombre": "ADQUISICIÓN DE MATERIAL Y RECURSOS DIDÁCTICOS PARA TRABAJO CON ESTUDIANTES DE EDUCACIÓN PARVULARIA DEL LICEO BICENTENARIO AUGUSTO SANTELICES VALENZUELA",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "I MUNICIPALIDAD DE LICANTEN",
-      "rut_organismo": "69.100.500-3",
-      "unidad_compra": "Departamento Educación",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 4000000,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 09:04",
-      "fecha_cierre": "2026-12-16 09:10",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "didáctico"
-      ],
-      "total_ofertas": 1,
-      "productos": [
-        {
-          "nombre": "Juguetes didácticos",
-          "descripcion": "ADQUISICIÓN DE MATERIAL Y RECURSOS DIDÁCTICOS PARA TRABAJO CON ESTUDIANTES DE EDUCACIÓN PARVULARIA DEL LICEO BICENTENARIO AUGUSTO SANTELICES VALENZUELA, SEGÚN DETALLE ADJUNTO",
-          "cantidad": 1,
-          "unidad": "EA",
-          "categoria": "60141006"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "724B2D72-B28A-4FED-8717-07EB3D914C83",
-          "nombre": "ANEXO OFICIO N°1569.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3299-345-COT26/ANEXO%20OFICIO%20N%C2%B01569.pdf",
-          "tipo": "pdf"
-        }
-      ],
-      "descripcion": "ADQUISICIÓN DE MATERIAL Y RECURSOS DIDÁCTICOS PARA TRABAJO CON ESTUDIANTES DE EDUCACIÓN PARVULARIA DEL LICEO BICENTENARIO AUGUSTO SANTELICES VALENZUELA",
-      "direccion_entrega": "ALEJANDRO ROJAS 130",
-      "plazo_entrega_dias": 3,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=3299-345-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=3299-345-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 68,
-      "ia": {
-        "v": false,
-        "q": true,
-        "l": false,
-        "lv": 2,
-        "s": 15,
-        "r": "Anexo mezcla madera, cartón y plástico; mayoría no clara",
-        "e": "4 Set de bloques de madera geométricos colores 100 piezas",
-        "t": 1797377884190,
-        "pv": 4
-      },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "4371-477-COT26",
@@ -3245,6 +3282,58 @@
         "r": "Materiales didácticos sin detalle de productos; requiere revisión",
         "e": "1x Juguetes didácticos [ADQUISICION DE MATERIALES DIDACTICOS PARA SALA CUNA",
         "t": 1797377884190,
+        "pv": 4
+      },
+      "revisar": true
+    },
+    {
+      "codigo": "1110404-403-COT26",
+      "tipo": "compra_agil",
+      "nombre": "ADQUISICIÓN DE MATERIALES DE DEPORTIVOS Y DIDACTICOS PARA ESTABLECIMIENTOS EDUCACIONALES DEL SLEPCH",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": "SERVICIO LOCAL DE EDUCACION DE CHINCHORRO",
+      "rut_organismo": null,
+      "unidad_compra": "SLEPCH - EE - Programa 02",
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": 751026,
+      "moneda": "CLP",
+      "fecha_publicacion": "2026-12-15 18:41",
+      "fecha_cierre": "2026-12-17 07:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [
+        "didáctico"
+      ],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [
+        {
+          "id": "330F9B04-6A70-495C-83A4-1425959B1974",
+          "nombre": "ANEXO COMPRA AGIL.docx",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1110404-403-COT26/ANEXO%20COMPRA%20AGIL.docx",
+          "tipo": "docx"
+        }
+      ],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=1110404-403-COT26",
+      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=1110404-403-COT26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 49,
+      "ia": {
+        "v": false,
+        "q": true,
+        "l": false,
+        "lv": 2,
+        "s": 15,
+        "r": "Materiales deportivos y didácticos sin detalle, requiere revisión",
+        "e": "ADQUISICIÓN DE MATERIALES DE DEPORTIVOS Y DIDACTICOS PARA ESTABLECIMIENTOS",
+        "t": 1797428545755,
         "pv": 4
       },
       "revisar": true
@@ -3313,7 +3402,8 @@
         "t": 1797377860252,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "1256505-133-COT26",
@@ -3379,7 +3469,8 @@
         "t": 1797377860252,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "1388974-464-COT26",
@@ -3452,132 +3543,51 @@
         "t": 1797377860252,
         "pv": 4
       },
-      "revisar": true
-    },
-    {
-      "codigo": "1622-826-COT26",
-      "tipo": "compra_agil",
-      "nombre": "ARTICULOS DE ESCRITORIO HOSPITAL SAN VICENTE DE T.T.",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "SERVICIO DE SALUD HOSPITAL DE SAN VICENTE DE TAGUA TAGUA",
-      "rut_organismo": "61.602.141-9",
-      "unidad_compra": "Hospital de San Vicente de Tagua Tagua",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 300000,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-14 09:51",
-      "fecha_cierre": "2026-12-16 08:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "porta"
-      ],
-      "total_ofertas": 3,
-      "productos": [
-        {
-          "nombre": "Portalápiz",
-          "descripcion": "SE SOLICITA LA COTIZACION DE PRODUCTOS DE ESCRITORIO. ADJUNTAR IMAGEN Y FICHA TECNICA DE CADA PRODUCTO OFERTADO, EL DESPACHO DEBERA REALIZARSE EN UN MAXIMO DE 3 DIAS DESDE EL ENVIO DE LA ORDEN DE COMPRA, CONTACTO DEL PROVEEDOR. ADJUNTO LISTADO DE LOS INSUMOS QUE SE NECESITAN",
-          "cantidad": 1,
-          "unidad": "EA",
-          "categoria": "44111509"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "54368C3C-773A-4942-8036-010D2A76D566",
-          "nombre": "LISTADO ARTICULOS DE ESCRITORIO.xlsx",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1622-826-COT26/LISTADO%20ARTICULOS%20DE%20ESCRITORIO.xlsx",
-          "tipo": "xlsx"
-        }
-      ],
-      "descripcion": "ADJUNTAR IMAGEN Y FICHA TECNICA DE CADA PRODUCTO OFERTADO, EL DESPACHO DEBERA REALIZARSE EN UN MAXIMO DE 3 DIAS DESDE EL ENVIO DE LA ORDEN DE COMPRA, CONTACTO DEL PROVEEDOR. ADJUNTO LISTADO DE LOS INSUMOS QUE SE NECESITAN",
-      "direccion_entrega": "JUAN BAUTISTA PASTENE 1100",
-      "plazo_entrega_dias": 2,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=1622-826-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=1622-826-COT26",
-      "desc_match": "porta",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 53,
-      "ia": {
-        "v": false,
-        "q": true,
-        "l": false,
-        "lv": 2,
-        "s": 10,
-        "r": "Portalápiz podría ser plástico; insumos de escritorio mixtos",
-        "e": "1x Portalápiz [SE SOLICITA LA COTIZACION DE PRODUCTOS DE ESCRITORIO",
-        "t": 1797271213199,
-        "pv": 4
-      },
       "revisar": true,
       "recuperado_corrida_anterior": true
     },
     {
-      "codigo": "4089-390-COT26",
+      "codigo": "5586-3630-COT26",
       "tipo": "compra_agil",
-      "nombre": "JUEGOS DIDACTICOS (CUBO DE EMOCIONES, ROMPE HIELO, Y MAZO DE CARTA)",
+      "nombre": "B/S MERCHANDISING",
       "estado": "publicada",
       "estado_glosa": "Publicada",
-      "organismo": "Ilustre Municipalidad de Longaví Depto. de Salud",
-      "rut_organismo": "69.130.602-k",
-      "unidad_compra": "Departamento de Salud",
+      "organismo": "UNIVERSIDAD DE LA FRONTERA",
+      "rut_organismo": "87.912.900-1",
+      "unidad_compra": "Universidad de la Frontera",
       "region": null,
       "region_nombre": null,
-      "monto_clp": 180285,
+      "monto_clp": 1000000,
       "moneda": "CLP",
-      "fecha_publicacion": "2026-12-14 10:08",
-      "fecha_cierre": "2026-12-16 08:00",
+      "fecha_publicacion": "2026-12-15 08:30",
+      "fecha_cierre": "2026-12-16 11:00",
       "fecha_ultimo_cambio": null,
       "palabras_clave_match": [
-        "didáctico"
+        "merchandising"
       ],
-      "total_ofertas": 1,
+      "total_ofertas": 0,
       "productos": [
         {
-          "nombre": "Juegos educativos",
-          "descripcion": "CUBO DE LAS EMOCIONES (REVISAR IMAGENES EN DOC EETT)",
-          "cantidad": 3,
-          "unidad": "EA",
-          "categoria": "60141101"
-        },
-        {
-          "nombre": "Juegos educativos",
-          "descripcion": "CUBO ROMPE HIELO (REVISAR IMAGENES EN DOC EETT)",
-          "cantidad": 4,
-          "unidad": "EA",
-          "categoria": "60141101"
-        },
-        {
-          "nombre": "Juegos educativos",
-          "descripcion": "MAZO CARTAS PREGUNTAS PODEROSAS (REVISAR IMAGENES EN DOC EETT)",
-          "cantidad": 2,
-          "unidad": "EA",
-          "categoria": "60141101"
+          "nombre": "Personalización de regalos o productos promocionales",
+          "descripcion": "MERCHANDISING",
+          "cantidad": 1,
+          "unidad": "GL",
+          "categoria": "80141611"
         }
       ],
       "adjuntos": [
         {
-          "id": "580F9085-5510-4404-BCCE-FCD953EA7C31",
-          "nombre": "Anexo Inhabilidades.doc",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/4089-390-COT26/Anexo%20Inhabilidades.doc",
-          "tipo": "doc"
-        },
-        {
-          "id": "115CC5E1-EC5A-41CD-929E-FAA8B4160C0C",
-          "nombre": "ESPECIFICACIONES TECNICAS DE JUEGOS DIDACTICOS.docx",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/4089-390-COT26/ESPECIFICACIONES%20TECNICAS%20DE%20JUEGOS%20DIDACTICOS.docx",
+          "id": "672B3068-4352-4404-A322-5F6926E2B11B",
+          "nombre": "sec 6181.docx",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/5586-3630-COT26/sec%206181.docx",
           "tipo": "docx"
         }
       ],
-      "descripcion": "Las presentes especificaciones técnicas norman el proceso de Compra ágil que efectúa el Departamento de Salud Municipal de Longaví, para la adquisición JUEGOS DIDACTICOS. El proveedor debe adjuntar de manera obligatoria los siguientes documentos: a) Cotización Formal b) ANEXO INHABILIDADES FIRMADO c) Ficha técnica D) Imágenes",
-      "direccion_entrega": "1 NORTE #160",
-      "plazo_entrega_dias": 2,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=4089-390-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=4089-390-COT26",
+      "descripcion": "MERCHANDISING",
+      "direccion_entrega": "FRANCISCO SALAZAR 01145",
+      "plazo_entrega_dias": 7,
+      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=5586-3630-COT26",
+      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=5586-3630-COT26",
       "prefiltro": {
         "pasa": true,
         "razon": ""
@@ -3589,8 +3599,8 @@
         "l": false,
         "lv": 2,
         "s": 5,
-        "r": "Cubos y mazo de cartas: material no especificado, posible cartón",
-        "e": "CUBO DE LAS EMOCIONES (REVISAR IMAGENES EN DOC EETT)",
+        "r": "Merchandising sin especificar producto ni material",
+        "e": "MERCHANDISING",
         "t": 1797377914779,
         "pv": 4
       },
@@ -3663,61 +3673,97 @@
       "revisar": true
     },
     {
-      "codigo": "5586-3630-COT26",
+      "codigo": "4201-836-COT26",
       "tipo": "compra_agil",
-      "nombre": "B/S MERCHANDISING",
+      "nombre": "COMPRA DE TROFEOS PARA TORNEOS Y LIGAS MUNICIPALES",
       "estado": "publicada",
       "estado_glosa": "Publicada",
-      "organismo": "UNIVERSIDAD DE LA FRONTERA",
-      "rut_organismo": "87.912.900-1",
-      "unidad_compra": "Universidad de la Frontera",
+      "organismo": "I MUNICIPALIDAD DE CURACAVI",
+      "rut_organismo": "69.073.900-3",
+      "unidad_compra": "DIAFI",
       "region": null,
       "region_nombre": null,
-      "monto_clp": 1000000,
+      "monto_clp": 1900000,
       "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 08:30",
-      "fecha_cierre": "2026-12-16 11:00",
+      "fecha_publicacion": "2026-12-15 17:12",
+      "fecha_cierre": "2026-12-16 17:30",
       "fecha_ultimo_cambio": null,
       "palabras_clave_match": [
-        "merchandising"
+        "medalla",
+        "trofeo"
       ],
-      "total_ofertas": 0,
+      "total_ofertas": 2,
       "productos": [
         {
-          "nombre": "Personalización de regalos o productos promocionales",
-          "descripcion": "MERCHANDISING",
+          "nombre": "Trofeos",
+          "descripcion": "COPAS METÁLICAS DORADAS, CON PLACA Y BASE, CON GRABADO Y LOGO MUNICIPAL, MEDIDA 30 CM (TERCER LUGAR)\n",
+          "cantidad": 7,
+          "unidad": "EA",
+          "categoria": "49101702"
+        },
+        {
+          "nombre": "Trofeos",
+          "descripcion": "COPA METÁLICA DORADA, CON PLACA Y BASE, CON GRABADO Y LOGO MUNICIPAL, MEDIDAS 40CM (SEGUNDO LUGAR)",
+          "cantidad": 3,
+          "unidad": "EA",
+          "categoria": "49101702"
+        },
+        {
+          "nombre": "Trofeos",
+          "descripcion": "COPA DORADA, CON PLACA Y BASE, GRABADO Y LOGO MUNICIPAL, MEDIDAS 50 CM (PRIMER LUGAR)\n",
           "cantidad": 1,
-          "unidad": "GL",
-          "categoria": "80141611"
+          "unidad": "EA",
+          "categoria": "49101702"
+        },
+        {
+          "nombre": "Trofeos",
+          "descripcion": "COPA METÁLICA DORADA, CON PLACA Y BASE, CON GRABADO Y LOGOS MUNICIPAL, MEDIDA 1.24CM\n",
+          "cantidad": 1,
+          "unidad": "EA",
+          "categoria": "49101702"
+        },
+        {
+          "nombre": "Trofeos",
+          "descripcion": "TROFEO GALARDON (RECONOCIMIENTO DE 20 CM) PLACA GRABADA CON LOGO MUNICIPAL, COLOR PLATEADO, PARA FUTBOL Y BASQUETBOL",
+          "cantidad": 27,
+          "unidad": "EA",
+          "categoria": "49101702"
+        },
+        {
+          "nombre": "Medallas",
+          "descripcion": "Medallas de 50 mm de diámetros, con cinta y logo , grabado en reverso.",
+          "cantidad": 800,
+          "unidad": "EA",
+          "categoria": "49101701"
         }
       ],
       "adjuntos": [
         {
-          "id": "672B3068-4352-4404-A322-5F6926E2B11B",
-          "nombre": "sec 6181.docx",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/5586-3630-COT26/sec%206181.docx",
-          "tipo": "docx"
+          "id": "86B54599-B9FB-413D-B7A0-19FEB4B4C0C0",
+          "nombre": "Solicitud de Compra 01340-2026.pdf",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/4201-836-COT26/Solicitud%20de%20Compra%2001340-2026.pdf",
+          "tipo": "pdf"
         }
       ],
-      "descripcion": "MERCHANDISING",
-      "direccion_entrega": "FRANCISCO SALAZAR 01145",
-      "plazo_entrega_dias": 7,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=5586-3630-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=5586-3630-COT26",
+      "descripcion": "DIDECO EXPEDIENTE NRO.31288, SOLICITUD NRO.1340 REQUIERE TROFEOS Y MEDALLAS, PARA TORNEOS Y LIGAS MUNICIPALES, DESPACHO A BODEGA MUNICIPAL, PRESENTAR COTIZACION FORMAL E IMAGEN DE LOS TROFEOS.",
+      "direccion_entrega": "AVENIDA AMBROSIO OHIGGINS 1305, CURACAVÍ",
+      "plazo_entrega_dias": 1,
+      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=4201-836-COT26",
+      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=4201-836-COT26",
       "prefiltro": {
         "pasa": true,
         "razon": ""
       },
-      "score_heuristico": 54,
+      "score_heuristico": 68,
       "ia": {
         "v": false,
         "q": true,
         "l": false,
         "lv": 2,
-        "s": 5,
-        "r": "Merchandising sin especificar producto ni material",
-        "e": "MERCHANDISING",
-        "t": 1797377914779,
+        "s": 0,
+        "r": "Mezcla con copas metálicas doradas explícitas; medallas sin material",
+        "e": "COPAS METÁLICAS DORADAS, CON PLACA Y BASE, CON GRABADO Y LOGO MUNICIPAL",
+        "t": 1797428545755,
         "pv": 4
       },
       "revisar": true
@@ -3843,7 +3889,8 @@
         "t": 1797377993998,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "2409-2169-COT26",
@@ -3920,7 +3967,8 @@
         "t": 1797377993998,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "3705-557-COT26",
@@ -3976,65 +4024,6 @@
         "r": "Galvanos con placa sublimada full color: proceso no 3D, material no claro",
         "e": "GALVANOS MEDIDAS 20*25 CMS DEDEN INCLUIR PLACA SUBLIMADA FULL COLOR",
         "t": 1797377993998,
-        "pv": 4
-      },
-      "revisar": true
-    },
-    {
-      "codigo": "1180922-12-COT26",
-      "tipo": "compra_agil",
-      "nombre": "Adquisición de set de evaluación cognitiva para Unidad de Hospitalización de Cuidados Intensivos de Psiquiatría (UHCIP) Infanto Adolescente",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "SERVICIO DE SALUD LOS RIOS",
-      "rut_organismo": "61.607.500-4",
-      "unidad_compra": "COMPRA CONVENIO GORE VALDIVIA",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 523017,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-14 09:13",
-      "fecha_cierre": "2026-12-16 08:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [],
-      "total_ofertas": 0,
-      "productos": [
-        {
-          "nombre": "Materiales educativos individuales",
-          "descripcion": "SET EVALUACION COGNITIVA. según especificaciones técnicas adjuntas.",
-          "cantidad": 3,
-          "unidad": "KIT",
-          "categoria": "60101703"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "A1ECF2A4-539F-4B11-A844-B61E28A7A431",
-          "nombre": "Términos de referencia SET EVALUACION COGNITIVA.docx",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1180922-12-COT26/T%C3%A9rminos%20de%20referencia%20SET%20EVALUACION%20COGNITIVA.docx",
-          "tipo": "docx"
-        }
-      ],
-      "descripcion": "El Servicio de Salud Los Ríos requiere adquirir lo siguiente para UHCIP Infanto Adolescente con las características técnicas que se detallan en estos TDR.",
-      "direccion_entrega": "ENTREGAR EN BODEGA LAS ÁNIMAS, AV. ESPAÑA 414, BODEGA 1, VALDIVIA.",
-      "plazo_entrega_dias": 3,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=1180922-12-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=1180922-12-COT26",
-      "triage": "set de evaluación cognitiva",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 62,
-      "ia": {
-        "v": false,
-        "q": true,
-        "l": false,
-        "lv": 2,
-        "s": 35,
-        "r": "Set de evaluación cognitiva sin material detallado; requiere revisión",
-        "e": "SET EVALUACION COGNITIVA. según especificaciones técnicas adjuntas.",
-        "t": 1797271260702,
         "pv": 4
       },
       "revisar": true,
@@ -4097,7 +4086,8 @@
         "t": 1797378046257,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "4050-1024-COT26",
@@ -4155,7 +4145,8 @@
         "t": 1797378046257,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "2403-1118-COT26",
@@ -4263,7 +4254,8 @@
         "t": 1797378022774,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "1741-644-COT26",
@@ -4348,7 +4340,8 @@
         "t": 1797378022774,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "3850-450-COT26",
@@ -4406,6 +4399,59 @@
         "r": "Cajas plásticas mezcladas con cestas de algodón; proporción incierta",
         "e": "Caja organizadora plástica tipo ratán, capacidad de 6,5 litros",
         "t": 1797378046257,
+        "pv": 4
+      },
+      "revisar": true,
+      "recuperado_corrida_anterior": true
+    },
+    {
+      "codigo": "2306-1238-COT26",
+      "tipo": "compra_agil",
+      "nombre": "PREMIACION DESTACADOS EXTRAESCOLAR 2026,FONDOS  FAEP 2025",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": "I MUNICIPALIDAD DE OSORNO",
+      "rut_organismo": null,
+      "unidad_compra": "IMUNI_OSORNO DEPTO EDUCACION",
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": 600000,
+      "moneda": "CLP",
+      "fecha_publicacion": "2026-12-15 17:42",
+      "fecha_cierre": "2026-12-16 18:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [
+        "premiación"
+      ],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [
+        {
+          "id": "FFA1E68F-3483-43BE-8ED5-2ABA3E343A97",
+          "nombre": "img20261215_17420144.pdf",
+          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/2306-1238-COT26/img20261215_17420144.pdf",
+          "tipo": "pdf"
+        }
+      ],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=2306-1238-COT26",
+      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=2306-1238-COT26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 29,
+      "ia": {
+        "v": false,
+        "q": true,
+        "l": false,
+        "lv": 2,
+        "s": 15,
+        "r": "Premiación sin detalle de productos, requiere revisión",
+        "e": "PREMIACION DESTACADOS EXTRAESCOLAR 2026,FONDOS FAEP 2025",
+        "t": 1797428545755,
         "pv": 4
       },
       "revisar": true
@@ -4467,7 +4513,8 @@
         "t": 1797378022774,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "1057439-6499-COT26",
@@ -4525,7 +4572,8 @@
         "t": 1797378022774,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "1238167-427-COT26",
@@ -4590,7 +4638,8 @@
         "t": 1797378022774,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "732434-98-COT26",
@@ -4655,7 +4704,8 @@
         "t": 1797378046257,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "2830-164-COT26",
@@ -4706,7 +4756,8 @@
         "t": 1797378046257,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "1213002-477-COT26",
@@ -4757,7 +4808,8 @@
         "t": 1797378046257,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "1057390-397-COT26",
@@ -4816,7 +4868,8 @@
         "t": 1797377993998,
         "pv": 4
       },
-      "revisar": true
+      "revisar": true,
+      "recuperado_corrida_anterior": true
     },
     {
       "codigo": "2591-2800-COT26",
@@ -4932,6 +4985,7 @@
         "razon": ""
       },
       "score_heuristico": 54,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -5001,6 +5055,7 @@
         "razon": ""
       },
       "score_heuristico": 54,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -5065,6 +5120,7 @@
         "razon": ""
       },
       "score_heuristico": 50,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -5108,6 +5164,7 @@
         "razon": ""
       },
       "score_heuristico": 50,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -5158,6 +5215,7 @@
         "razon": ""
       },
       "score_heuristico": 50,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -5220,6 +5278,7 @@
         "razon": ""
       },
       "score_heuristico": 50,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -5501,6 +5560,7 @@
         "razon": ""
       },
       "score_heuristico": 50,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -5684,6 +5744,7 @@
         "razon": ""
       },
       "score_heuristico": 50,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -5741,6 +5802,7 @@
         "razon": ""
       },
       "score_heuristico": 50,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -5791,6 +5853,7 @@
         "razon": ""
       },
       "score_heuristico": 50,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -5841,6 +5904,7 @@
         "razon": ""
       },
       "score_heuristico": 50,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -5989,6 +6053,7 @@
         "razon": ""
       },
       "score_heuristico": 48,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -6070,98 +6135,7 @@
         "razon": ""
       },
       "score_heuristico": 45,
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "4301-84-LE26",
-      "tipo": "licitacion",
-      "nombre": "Señalética Borde Humedal Urbano La Laguna y Estero",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "I MUNICIPALIDAD DE ZAPALLAR",
-      "rut_organismo": "69.050.400-6",
-      "unidad_compra": "IMUNI_ ZAPALLAR",
-      "region": 5,
-      "region_nombre": "Valparaíso",
-      "monto_clp": 17284679,
-      "moneda": "CLP",
-      "fecha_publicacion": null,
-      "fecha_cierre": "2026-12-28 15:30:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "señalética"
-      ],
-      "total_ofertas": null,
-      "productos": [
-        {
-          "nombre": "Letreros",
-          "descripcion": "Señalética para el Borde del Humedal Urbano La Laguna y Estero Catapilco, comuna de Zapallar",
-          "cantidad": 1.0,
-          "unidad": "Global",
-          "categoria": "55121727"
-        }
-      ],
-      "adjuntos": [],
-      "descripcion": "Señalética para el Borde del Humedal Urbano La Laguna y Estero Catapilco, comuna de Zapallar",
-      "direccion_entrega": null,
-      "plazo_entrega_dias": null,
-      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4301-84-LE26",
-      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=4301-84-LE26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 53,
-      "tipo_licitacion": "LE",
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "5510-83-COT26",
-      "tipo": "compra_agil",
-      "nombre": "Adquisición de accesorios organizadores y paneles exhibidores para ropero – FCFM, Universidad de Chile",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "UNIVERSIDAD DE CHILE",
-      "rut_organismo": "60.910.000-1",
-      "unidad_compra": "FCFM Oficina de Arquitectura",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 3700000,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 12:22",
-      "fecha_cierre": "2026-12-16 12:45",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "exhibidor"
-      ],
-      "total_ofertas": 3,
-      "productos": [
-        {
-          "nombre": "Perchas de ropa",
-          "descripcion": "Set accesorios ropero FCFM: 200 ganchos madera maciza 46 cm antiarrugas c/barra pantalón; 20 ganchos metálicos tipo S cromados; 3 colgadores madera/metal para corbatas; 120 ganchos madera maciza c/pinzas metálicas ajustables; y 2 paneles exhibidores ranurados muro negro (40x120 cm) c/9 ganchos cromados c/u. Productos nuevos, incluir despacho a Beauchef 850 Santiago y ficha/foto técnica en oferta.",
-          "cantidad": 1,
-          "unidad": "EA",
-          "categoria": "53102507"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "47F0F0E1-91F4-4B41-9A5F-0DB4199970F5",
-          "nombre": "accesorios ropero.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/5510-83-COT26/accesorios%20ropero.pdf",
-          "tipo": "pdf"
-        }
-      ],
-      "descripcion": "Se requiere adquirir accesorios organizadores y paneles exhibidores para habilitar un ropero institucional en sus dependencias.\nLos productos solicitados deben ser nuevos, sin uso y de primera calidad, cumpliendo con las especificaciones técnicas y cantidades detalladas en el listado de ítems adjunto. Se adjunta lámina referencial con las características visuales esperadas para cada artículo (no excluyente respecto de marcas, aceptándose equivalentes técnicos de igual o superior calidad. ",
-      "direccion_entrega": "BEAUCHEF 850",
-      "plazo_entrega_dias": 3,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=5510-83-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=5510-83-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 51,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -6209,207 +6183,7 @@
         "razon": ""
       },
       "score_heuristico": 49,
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "1738-479-COT26",
-      "tipo": "compra_agil",
-      "nombre": "IMPLEMENTACION SALA DE CUIDADOR REMUNERADO MOBILIARIO Y EQUIPAMIENTO DE ESTIMULACION Y DIDACTICO",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "I MUNICIPALIDAD DE VILLA ALEGRE",
-      "rut_organismo": null,
-      "unidad_compra": "Ilustre Municipalidad de Villa Alegre",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 500000,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-14 19:21",
-      "fecha_cierre": "2026-12-15 20:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "didáctico"
-      ],
-      "total_ofertas": null,
-      "productos": [],
-      "adjuntos": [
-        {
-          "id": "B01151A4-23C7-4E01-8DB6-46B63357A4DA",
-          "nombre": "sol_26946.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1738-479-COT26/sol_26946.pdf",
-          "tipo": "pdf"
-        },
-        {
-          "id": "26320636-5EFB-4B80-B82C-856CBB2FC5A2",
-          "nombre": "26946_COMPRA MOBILIARRIO Y EQUIPAMIENTO DE ESTIMULACIÓN Y DIDÁCTI.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1738-479-COT26/26946_COMPRA%20MOBILIARRIO%20Y%20EQUIPAMIENTO%20DE%20ESTIMULACI%C3%93N%20Y%20DID%C3%81CTI.pdf",
-          "tipo": "pdf"
-        },
-        {
-          "id": "0229414D-D6A2-42FF-837F-29D690DD318E",
-          "nombre": "26946_CDP 165 - MOBILIARIO Y EQUIPAMIENTO ESTI Y DIDAC CCDC.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1738-479-COT26/26946_CDP%20165%20-%20MOBILIARIO%20Y%20EQUIPAMIENTO%20ESTI%20Y%20DIDAC%20CCDC.pdf",
-          "tipo": "pdf"
-        }
-      ],
-      "descripcion": null,
-      "direccion_entrega": null,
-      "plazo_entrega_dias": null,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=1738-479-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=1738-479-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 49,
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "2102-640-COT26",
-      "tipo": "compra_agil",
-      "nombre": "LETRERO ACRILICO CON DISEÑO PARCIALIZADO",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE LEBU",
-      "rut_organismo": "61.602.212-1",
-      "unidad_compra": "Hospital Lebu",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 170765,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 15:57",
-      "fecha_cierre": "2026-12-16 16:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "letrero"
-      ],
-      "total_ofertas": 2,
-      "productos": [
-        {
-          "nombre": "Letreros publicitarios",
-          "descripcion": "Letrero acrílico con diseño personalizado de 80 cm x 130 cm, SEGUN DOCUMENTO ADJUNTO",
-          "cantidad": 1,
-          "unidad": "EA",
-          "categoria": "82101501"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "18CDF83A-00F7-4728-ADC5-840CBD58907C",
-          "nombre": "_AYÚDANOS A CATEGORIZAR TU URGENCIA (1).pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/2102-640-COT26/_AY%C3%9ADANOS%20A%20CATEGORIZAR%20TU%20URGENCIA%20%281%29.pdf",
-          "tipo": "pdf"
-        },
-        {
-          "id": "E8B35BE9-6B84-4E68-B8B7-B5B299578D94",
-          "nombre": "ANEXO TECNICO LETRERO ACRILICO CATEGORIZACION.docx",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/2102-640-COT26/ANEXO%20TECNICO%20LETRERO%20ACRILICO%20CATEGORIZACION.docx",
-          "tipo": "docx"
-        }
-      ],
-      "descripcion": "Se solicita a los proveedores adjuntar ficha técnica o cotización detallada, fotografía. (*) Despacho al establecimiento. ",
-      "direccion_entrega": "DR OCTAVIO ORELLANA 54",
-      "plazo_entrega_dias": 3,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=2102-640-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=2102-640-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 48,
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "3092-87-COT26",
-      "tipo": "compra_agil",
-      "nombre": "SERVICIOS DE IMPRESION DE LETREROS Y PENDONES PARA  FERIA CAMPESINA POLIGONO LAS DICHAS CASABLANCA PROGRAMA PROMOCION DE LA SALUD",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "I MUNICIPALIDAD DE CASABLANCA",
-      "rut_organismo": "69.061.400-6",
-      "unidad_compra": "Depto de Salud",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 1937000,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 10:40",
-      "fecha_cierre": "2026-12-16 17:30",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "letrero"
-      ],
-      "total_ofertas": 4,
-      "productos": [
-        {
-          "nombre": "Letreros publicitarios",
-          "descripcion": "1 Letrero de madera horizontal :\n3 cm. de grosor x 200 cm. de largo  x 100 cm. de alto, pintado con letras  pintura color negro  y terminación con impregnante de madera y barniz. (Para ello se deberá indicar además, la instalación con toda su implementación ej. Postes, en sector rural de Las Dichas, comuna de Casablanca).",
-          "cantidad": 1,
-          "unidad": "EA",
-          "categoria": "82101501"
-        },
-        {
-          "nombre": "Letreros publicitarios",
-          "descripcion": "Pendón Roller:  80 × 200 cm, tela PVC , estampado a colores. ( Se adjunta diseño) (como referencias oferta debe adjuntar  trabajos realizados)",
-          "cantidad": 4,
-          "unidad": "EA",
-          "categoria": "82101501"
-        },
-        {
-          "nombre": "Letreros publicitarios",
-          "descripcion": "Pendón Colgante: , 100 × 100 cm (tela pvc) estampado colores para ser colgado en postes) ( Se adjunta diseño) (como referencias oferta debe adjuntar  trabajos realizados)",
-          "cantidad": 5,
-          "unidad": "EA",
-          "categoria": "82101501"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "D3AFF796-A341-49F2-9109-72D5BB003E6A",
-          "nombre": "LETRERO MADERA.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3092-87-COT26/LETRERO%20MADERA.pdf",
-          "tipo": "pdf"
-        },
-        {
-          "id": "70CFE96B-DB4C-47E7-B406-274373308DAD",
-          "nombre": "PENDON 1.png",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3092-87-COT26/PENDON%201.png",
-          "tipo": "png"
-        },
-        {
-          "id": "CD900DEC-B4FE-4902-820E-A92F4865DD1B",
-          "nombre": "PENDON 2.png",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3092-87-COT26/PENDON%202.png",
-          "tipo": "png"
-        },
-        {
-          "id": "ACBF64AF-482E-45E8-9381-D4FA446E6802",
-          "nombre": "PENDON 3.png",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3092-87-COT26/PENDON%203.png",
-          "tipo": "png"
-        },
-        {
-          "id": "2D6402E8-CC37-4C99-B151-D58846585D2D",
-          "nombre": "PENDON 4.png",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3092-87-COT26/PENDON%204.png",
-          "tipo": "png"
-        },
-        {
-          "id": "6A32A29B-EA45-40E1-81E5-6532A47B1893",
-          "nombre": "5  UNDIADES PENDON COLGANTE.png",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3092-87-COT26/5%20UNDIADES%20PENDON%20COLGANTE.png",
-          "tipo": "png"
-        }
-      ],
-      "descripcion": "ADQUISICION DE LETREROS Y PENDONES FERIA CAMPESINA POLIGONO LAS DICHAS CASABLANCA PROGRAMA PROMOCION DE LA SALUD ( Se adjunta diseño) (como referencias oferta debe adjuntar  trabajos realizados)",
-      "direccion_entrega": "Casablanca",
-      "plazo_entrega_dias": 10,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=3092-87-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=3092-87-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 47,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -6457,6 +6231,7 @@
         "razon": ""
       },
       "score_heuristico": 47,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -6497,6 +6272,7 @@
         "razon": ""
       },
       "score_heuristico": 47,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -6537,6 +6313,7 @@
         "razon": ""
       },
       "score_heuristico": 47,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -6590,55 +6367,7 @@
         "razon": ""
       },
       "score_heuristico": 47,
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "1380-5800-COT26",
-      "tipo": "compra_agil",
-      "nombre": "CUCHILLETE 3D",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "HOSPITAL DOCTOR HERNAN HENRIQUEZ ARAVENA",
-      "rut_organismo": "61.602.232-6",
-      "unidad_compra": "HOSPITAL DOCTOR HERNAN HENRIQUEZ ARAVENA",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 1500000,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 10:06",
-      "fecha_cierre": "2026-12-16 11:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "3d"
-      ],
-      "total_ofertas": 3,
-      "productos": [
-        {
-          "nombre": "Kits de vitrectomía oftalmológica",
-          "descripcion": "408-1026 CUCHILLETE 3D 2.75MM ANGULADO",
-          "cantidad": 150,
-          "unidad": "EA",
-          "categoria": "42294513"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "40457C0F-3096-4B18-B1A0-F0D37B07C508",
-          "nombre": "T. R COMPRA AGIL.doc",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1380-5800-COT26/T.%20R%20COMPRA%20AGIL.doc",
-          "tipo": "doc"
-        }
-      ],
-      "descripcion": "SOLICITADO POR HOSPITAL DR. H.H.A. DE TEMUCO",
-      "direccion_entrega": "MANUEL MONTT 115",
-      "plazo_entrega_dias": 2,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=1380-5800-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=1380-5800-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 47,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -6693,6 +6422,7 @@
         "razon": ""
       },
       "score_heuristico": 47,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -6746,83 +6476,7 @@
         "razon": ""
       },
       "score_heuristico": 47,
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "3567-611-COT26",
-      "tipo": "compra_agil",
-      "nombre": "LETREROS Y MATERIALES PARA INSTALACIÓN",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "I MUNICIPALIDAD DE FLORIDA",
-      "rut_organismo": "69.150.700-9",
-      "unidad_compra": "Ilustre Municipalidad De Florida",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 1500000,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 08:28",
-      "fecha_cierre": "2026-12-16 10:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "letrero"
-      ],
-      "total_ofertas": 3,
-      "productos": [
-        {
-          "nombre": "Letreros",
-          "descripcion": "LETRERO DE NO ESTACIONAR  RPO-13",
-          "cantidad": 6,
-          "unidad": "EA",
-          "categoria": "55121727"
-        },
-        {
-          "nombre": "Letreros",
-          "descripcion": "LETRERO DE SALIDA CARRO BOMBERO PO-15",
-          "cantidad": 8,
-          "unidad": "EA",
-          "categoria": "55121727"
-        },
-        {
-          "nombre": "Letreros",
-          "descripcion": "LETRERO ESTACIONAMIENTO RESERVADO",
-          "cantidad": 4,
-          "unidad": "EA",
-          "categoria": "55121727"
-        },
-        {
-          "nombre": "Perfiles de hierro",
-          "descripcion": "PERFIL 50X50 DE 6 MTS",
-          "cantidad": 10,
-          "unidad": "EA",
-          "categoria": "30102303"
-        },
-        {
-          "nombre": "Cemento",
-          "descripcion": "SACOS DE CEMENTO",
-          "cantidad": 5,
-          "unidad": "EA",
-          "categoria": "30111601"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "3C28605A-E136-46E4-88E8-53D8ADABDA85",
-          "nombre": "Imagenes letreros.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3567-611-COT26/Imagenes%20letreros.pdf",
-          "tipo": "pdf"
-        }
-      ],
-      "descripcion": "ADQUISICIONES DE LETREROS Y MATERIALES PARA INSTALACIÓN",
-      "direccion_entrega": "ARTURO PRAT N° 675",
-      "plazo_entrega_dias": 3,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=3567-611-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=3567-611-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 47,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -6884,6 +6538,7 @@
         "razon": ""
       },
       "score_heuristico": 45,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -6932,157 +6587,7 @@
         "razon": ""
       },
       "score_heuristico": 45,
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "3871-125-COT26",
-      "tipo": "compra_agil",
-      "nombre": "ADQUISICION DE MUG TERMINOS",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "Municipalidad de Pemuco - Salud",
-      "rut_organismo": "72.632.100-0",
-      "unidad_compra": "Salud",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 296408,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 10:13",
-      "fecha_cierre": "2026-12-16 10:30",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [],
-      "total_ofertas": 3,
-      "productos": [
-        {
-          "nombre": "Impresión promocional o publicitaria",
-          "descripcion": "TAZONES MUG, SEGUN ANEXO.",
-          "cantidad": 50,
-          "unidad": "EA",
-          "categoria": "82121505"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "0CBFBE93-F579-452D-82B1-D58ABFD372D1",
-          "nombre": "Compra Ágil Tazónes Mug.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/3871-125-COT26/Compra%20%C3%81gil%20Taz%C3%B3nes%20Mug.pdf",
-          "tipo": "pdf"
-        }
-      ],
-      "descripcion": "Se requiere la adquisición de Tazones Mug Termicos para el Programa Habilidades para la Vida II, con la finalidad de que los docentes tengan materiales en los autocuidados laborales, según lo establecido en el Convenio entre ambas instituciones.",
-      "direccion_entrega": "PLACILLA N° 535 - SEGUNDO PISO",
-      "plazo_entrega_dias": 3,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=3871-125-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=3871-125-COT26",
-      "triage": "MUG TERMINOS",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 45,
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "545598-1472-COT26",
-      "tipo": "compra_agil",
-      "nombre": "ADQUISICIÓN DE SET BOX ECOLOGICO PARA ESCRITORIO (SP N°11548)",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "CORP MUNICIPAL DE CASTRO PARA LA EDUCACION SALUD Y ATENCION AL MENOR",
-      "rut_organismo": "71.149.700-5",
-      "unidad_compra": "corpocas",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 2581250,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 10:12",
-      "fecha_cierre": "2026-12-16 10:30",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [],
-      "total_ofertas": 4,
-      "productos": [
-        {
-          "nombre": "Notas de papel autoadhesivo",
-          "descripcion": "SE REQUIERE SET DE BOX ECOLOGICO PARA ESCRITORIO SEGUN SP N°11548 Y EE.TT ADJUNTAS.",
-          "cantidad": 413,
-          "unidad": "EA",
-          "categoria": "14111530"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "0FE98210-90DE-4C86-85FB-8AEE22C03F49",
-          "nombre": "SP N°11548 Y EE.TT.pdf",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/545598-1472-COT26/SP%20N%C2%B011548%20Y%20EE.TT.pdf",
-          "tipo": "pdf"
-        }
-      ],
-      "descripcion": "\nADJUNTAR COTIZACION Y ESTA DEBE VENIR CON EL DETALLE DE LOS PRODUCTOS. COTIZAR EN EL PORTAL POR EL MISMO VALOR QUE LA COTIZACION ADJUNTA / CONSIDERAR EL VALOR CON FLETE INCLUIDO/",
-      "direccion_entrega": "OHIGGINS 557",
-      "plazo_entrega_dias": 3,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=545598-1472-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=545598-1472-COT26",
-      "triage": "SET BOX ECOLOGICO",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 45,
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "2658-1653-COT26",
-      "tipo": "compra_agil",
-      "nombre": "ESFERA Y MONO DE NAVIDAD",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "I MUNICIPALIDAD DE ANCUD",
-      "rut_organismo": "69.230.100-5",
-      "unidad_compra": "Municipalidad de Ancud",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 1200000,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 09:46",
-      "fecha_cierre": "2026-12-16 09:55",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [],
-      "total_ofertas": 3,
-      "productos": [
-        {
-          "nombre": "Luces de árboles",
-          "descripcion": "ESFERA NAVIDAD 15 CM ROJO",
-          "cantidad": 100,
-          "unidad": "EA",
-          "categoria": "39111514"
-        },
-        {
-          "nombre": "Luces de árboles",
-          "descripcion": "ESFERA NAVIDAD 15 CM. DORADO",
-          "cantidad": 100,
-          "unidad": "EA",
-          "categoria": "39111514"
-        },
-        {
-          "nombre": "Luces de árboles",
-          "descripcion": "MOÑO ROJO PLUSH TIPO LAZO 35 X 40 CM.",
-          "cantidad": 150,
-          "unidad": "EA",
-          "categoria": "39111514"
-        }
-      ],
-      "adjuntos": [],
-      "descripcion": "LO ANTERIOR, SERÁ UTILIZADO PARA LA ORNAMENTACIÓN - DECORACIÓN DE LUCES Y ADORNOS EN ESPACIOS PÚBLICOS - DE LAS ACTIVIDADES DE NAVIDAD.",
-      "direccion_entrega": "BLANCO ENCALADA 660",
-      "plazo_entrega_dias": 2,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=2658-1653-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=2658-1653-COT26",
-      "triage": "ESFERA Y MONO DE NAVIDAD",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 45,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7137,6 +6642,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7184,6 +6690,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7231,6 +6738,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7320,6 +6828,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7379,6 +6888,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7426,6 +6936,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7466,6 +6977,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7520,6 +7032,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7574,6 +7087,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7627,6 +7141,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7680,6 +7195,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7727,6 +7243,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7801,6 +7318,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7860,6 +7378,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -7907,55 +7426,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "1230750-287-COT26",
-      "tipo": "compra_agil",
-      "nombre": "FUSC 211 MEDALLAS PARA DESPACHO VIERNES 18 DICIEMBRE",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "Corporación Municipal De Cultura y Deportes de Recoleta",
-      "rut_organismo": "65.733.150-3",
-      "unidad_compra": "Corporación Municipal De Cultura y Deportes de Recoleta",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 100000,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 13:12",
-      "fecha_cierre": "2026-12-16 13:30",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "medalla"
-      ],
-      "total_ofertas": 0,
-      "productos": [
-        {
-          "nombre": "Medallas",
-          "descripcion": "•\tmedallas de 5cm de diámetro o superior, \n•\tmetálicas, \n•\tdoradas, \n•\tcon logo de la corporación de cultura y deporte de Recoleta\n•\tgrabadas en el dorso club deportivo Lita Castillo Recoleta 2026\n•\tcinta azul\n\nPARA DESPACHO DÍA 18 DE DICIEMBRE",
-          "cantidad": 40,
-          "unidad": "EA",
-          "categoria": "49101701"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "29C0FCE9-6941-4BF2-A83A-11C34C61F8EC",
-          "nombre": "SOLICITUD DE COMPRA FUSC 211 MEDALLAS.docx",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/1230750-287-COT26/SOLICITUD%20DE%20COMPRA%20FUSC%20211%20MEDALLAS.docx",
-          "tipo": "docx"
-        }
-      ],
-      "descripcion": "IMPORTANTE: Para que su oferta sea evaluada, deberá adjuntar cotización formal (obligatorio) detallando los productos, en caso contrario su oferta podrá ser declarada inadmisible, indicar contacto telefónico vigente de la empresa y datos de transferencia encontrados en el adjunto.",
-      "direccion_entrega": "AV. RECOLETA 3005",
-      "plazo_entrega_dias": 1,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=1230750-287-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=1230750-287-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -8003,6 +7474,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -8089,6 +7561,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -8143,55 +7616,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
-      "sin_evaluar": true
-    },
-    {
-      "codigo": "4277-13-COT26",
-      "tipo": "compra_agil",
-      "nombre": "MTS, MTS ADQUISICIÓN DE ESTÍMULOS ESCOLARES – ESCUELA JUAN FERRIERE CAIRE",
-      "estado": "publicada",
-      "estado_glosa": "Publicada",
-      "organismo": "I MUNICIPALIDAD DE ANGOL",
-      "rut_organismo": "69.180.100-4",
-      "unidad_compra": "ESCUELA JUAN FERRER CAIRE",
-      "region": null,
-      "region_nombre": null,
-      "monto_clp": 500000,
-      "moneda": "CLP",
-      "fecha_publicacion": "2026-12-15 12:34",
-      "fecha_cierre": "2026-12-16 13:00",
-      "fecha_ultimo_cambio": null,
-      "palabras_clave_match": [
-        "premiación"
-      ],
-      "total_ofertas": 0,
-      "productos": [
-        {
-          "nombre": "Mochilas",
-          "descripcion": "Adquisición de artículos tecnológicos, deportivos y escolares destinados a la premiación al esfuerzo y perseverancia de estudiantes de la Escuela Juan Ferriere Caire. Se aceptarán ofertas totales o parciales por línea, conforme a las especificaciones técnicas, administrativas y criterios de selección establecidos en el RTAC adjunto.",
-          "cantidad": 1,
-          "unidad": "EA",
-          "categoria": "53121603"
-        }
-      ],
-      "adjuntos": [
-        {
-          "id": "5B79E8CB-5956-4490-94BB-8F39C5BB5DA6",
-          "nombre": "RTAC_Estimulos_F41.docx",
-          "url": "https://raw.githubusercontent.com/Nyctric/compra-agil-feed/master/adjuntos/4277-13-COT26/RTAC_Estimulos_F41.docx",
-          "tipo": "docx"
-        }
-      ],
-      "descripcion": "Adquisición de artículos tecnológicos, deportivos y escolares destinados a la premiación al esfuerzo y perseverancia de estudiantes de la Escuela Juan Ferriere Caire. Se aceptarán ofertas totales o parciales por línea, conforme a las especificaciones técnicas, administrativas y criterios de selección establecidos en el RTAC adjunto.",
-      "direccion_entrega": "Lautaro N° 89, Angol",
-      "plazo_entrega_dias": 1,
-      "ficha_publica": "https://buscador.mercadopublico.cl/ficha?code=4277-13-COT26",
-      "url_detalle_api": "https://api.buscador.mercadopublico.cl/compra-agil?action=ficha&code=4277-13-COT26",
-      "prefiltro": {
-        "pasa": true,
-        "razon": ""
-      },
-      "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -8246,6 +7671,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -8356,6 +7782,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -8424,6 +7851,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -8471,6 +7899,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -8518,6 +7947,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -8565,6 +7995,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -8661,6 +8092,7 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
       "sin_evaluar": true
     },
     {
@@ -8701,6 +8133,391 @@
         "razon": ""
       },
       "score_heuristico": 44,
+      "recuperado_corrida_anterior": true,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "948354-190-LE26",
+      "tipo": "licitacion",
+      "nombre": "CONTRATACIÓN DEL SERVICIO DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO CON REPUESTOS INCLUIDOS PARA TEST DE ESFUERZO FULL VISIÓN MODELO TMX 428 PARA EL HOSPITAL DIPRECA",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-21 16:00:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=948354-190-LE26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=948354-190-LE26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 3,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "1057489-389-LE26",
+      "tipo": "licitacion",
+      "nombre": "Servicio de Mantenimiento Preventivo para Equipo de Rayos X marca Philips modelo Essenta DR por un periodo de doce 12 meses perteneciente al Servicio de Urgencias del Hospital del Salvador",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-21 15:00:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057489-389-LE26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=1057489-389-LE26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 0,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "1057489-390-LP26",
+      "tipo": "licitacion",
+      "nombre": "Servicio de Mantenimiento para Tomógrafo Axial Computarizado TAC marca TOSHIBA modelo AQUILION PRIME perteneciente al Servicio de Imagenología del Hospital del Salvador",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2027-01-04 15:09:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057489-390-LP26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=1057489-390-LP26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 0,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "1057539-176-LR26",
+      "tipo": "licitacion",
+      "nombre": "CONVENIO DE MANTENIMIENTO PREVENTIVO- CORRECTIVO TAC INCLUYE VISITA DIAGNÓSTICO Y REPUESTOS SOLIC 2026-1342",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-18 15:00:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057539-176-LR26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=1057539-176-LR26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 0,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "1080936-54-LE26",
+      "tipo": "licitacion",
+      "nombre": "ESCIPOL - CONVENIO DE SUMINISTRO E INSTALACIÓN DE TERMOPANELES Y REPUESTOS",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-16 15:30:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1080936-54-LE26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=1080936-54-LE26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 0,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "1233829-15-LE26",
+      "tipo": "licitacion",
+      "nombre": "MEJORA SOPORTE MANTENIMIENTO HOST Y ASESORÍA WEB 2027 - 2028",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-17 15:00:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1233829-15-LE26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=1233829-15-LE26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 0,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "1374899-62-LP26",
+      "tipo": "licitacion",
+      "nombre": "IMPLEMENTACIÓN DE UN SISTEMA DE GESTIÓN DE TURNOS CONTROL HORARIO Y CÁLCULO DE COMPENSACIONES CON ARRIENDO DE RELOJES CONTROL SOPORTE Y MANTENCIÓN",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-28 15:01:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1374899-62-LP26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=1374899-62-LP26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 0,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "2182-9-LE26",
+      "tipo": "licitacion",
+      "nombre": "MANTENCIÓN DE TERMOACUMULADORES",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-30 16:00:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2182-9-LE26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=2182-9-LE26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 0,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "2277-42-LR26",
+      "tipo": "licitacion",
+      "nombre": "INSTALACION Y MANTENCION DE LA SEÑALIZACIÓN VIAL EN LA COMUNA DE PUDAHUEL",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2027-01-22 09:00:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2277-42-LR26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=2277-42-LR26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 0,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "2277-48-LE26",
+      "tipo": "licitacion",
+      "nombre": "MANTENCION ARRIENDO EQUIPOS GABINETE PSICOTECNICO",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-22 09:00:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2277-48-LE26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=2277-48-LE26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 0,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "2348-49-LE26",
+      "tipo": "licitacion",
+      "nombre": "ADQUISICION REPUESTOS Y ACCESORIOS VEHICULOS.",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-21 15:10:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2348-49-LE26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=2348-49-LE26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 0,
+      "sin_evaluar": true
+    },
+    {
+      "codigo": "2585-187-LE26",
+      "tipo": "licitacion",
+      "nombre": "ADQ. REPUESTOS PARA CAMIONETAS DIMAO ORD N° 9302026 LSV IMA",
+      "estado": "publicada",
+      "estado_glosa": "Publicada",
+      "organismo": null,
+      "rut_organismo": null,
+      "unidad_compra": null,
+      "region": null,
+      "region_nombre": null,
+      "monto_clp": null,
+      "moneda": "CLP",
+      "fecha_publicacion": null,
+      "fecha_cierre": "2026-12-28 15:05:00",
+      "fecha_ultimo_cambio": null,
+      "palabras_clave_match": [],
+      "total_ofertas": null,
+      "productos": [],
+      "adjuntos": [],
+      "descripcion": null,
+      "direccion_entrega": null,
+      "plazo_entrega_dias": null,
+      "ficha_publica": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2585-187-LE26",
+      "url_detalle_api": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json?codigo=2585-187-LE26",
+      "prefiltro": {
+        "pasa": true,
+        "razon": ""
+      },
+      "score_heuristico": 0,
       "sin_evaluar": true
     }
   ]
